@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Cliente externo CORS · Biblioteca UNCP</title>
+  <style>
+    body { font-family: Segoe UI, system-ui, sans-serif; background: #f7f3ea; color: #1c2420; margin: 0; padding: 2rem; }
+    .card { max-width: 980px; margin: 0 auto; background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.08); padding: 1.6rem 2rem; }
+    h1 { margin: 0 0 .3rem; color: #0f3b2e; font-size: 1.5rem; }
+    .origen { font-family: Consolas, monospace; background: #e3efe8; padding: .2rem .5rem; border-radius: 6px; }
+    .estado { margin: 1.2rem 0; padding: 1rem 1.2rem; border-radius: 12px; font-weight: 600; }
+    .ok { background: #e2f3e9; color: #17663f; }
+    .error { background: #f8e1dc; color: #b4412f; }
+    ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; list-style: none; padding: 0; }
+    li { display: flex; gap: .7rem; align-items: center; background: #faf7f0; border-radius: 10px; padding: .6rem; }
+    li img { width: 46px; aspect-ratio: 2/3; object-fit: cover; border-radius: 4px; }
+    pre { background: #0c0c0c; color: #e5e5e5; padding: 1rem; border-radius: 10px; font-size: .85rem; overflow: auto; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Cliente externo (simula campus virtual / app móvil)</h1>
+    <p>Este HTML se sirve desde el origen <span class="origen" id="origen"></span> y consume la API en
+      <span class="origen" id="api"></span> mediante <code>fetch()</code> con <code>credentials: "include"</code>.</p>
+    <div id="estado" class="estado">Consultando…</div>
+    <ul id="libros"></ul>
+    <pre id="detalle"></pre>
+  </div>
+  <script>
+    const api = new URLSearchParams(location.search).get("api") || "http://127.0.0.1:8000";
+    document.getElementById("origen").textContent = location.origin;
+    document.getElementById("api").textContent = api + "/api/libros/";
+    fetch(api + "/api/libros/?page_size=6&ordering=-año", { credentials: "include" })
+      .then(async (r) => {
+        const data = await r.json();
+        document.getElementById("estado").className = "estado ok";
+        document.getElementById("estado").textContent = `✅ CORS permitido: HTTP ${r.status} · ${data.count} libros en el catálogo (origen en CORS_ALLOWED_ORIGINS)`;
+        document.getElementById("libros").innerHTML = data.results.map((l) =>
+          `<li><img src="${l.portada_url}" alt=""><div><b>${l.titulo}</b><br><small>${l.autor.nombre} · ${l.año}</small></div></li>`).join("");
+        document.getElementById("detalle").textContent = `fetch("${api}/api/libros/?page_size=6&ordering=-año", { credentials: "include" })\n→ status ${r.status} ${r.statusText}\n→ content-type: ${r.headers.get("content-type")}`;
+      })
+      .catch((e) => {
+        document.getElementById("estado").className = "estado error";
+        document.getElementById("estado").textContent = `❌ Bloqueado por la política CORS del navegador: ${e} (el origen ${location.origin} no está en CORS_ALLOWED_ORIGINS)`;
+      });
+  </script>
+</body>
+</html>

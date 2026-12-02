@@ -1,0 +1,822 @@
+{
+  "autores": {
+    "Robert C. Martin": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Ingeniero de software conocido como 'Uncle Bob', coautor del Manifiesto Ágil y referente del código limpio."
+    },
+    "Andrew Hunt": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Programador y escritor, coautor del Manifiesto Ágil y cofundador de The Pragmatic Bookshelf."
+    },
+    "Erich Gamma": {
+      "nacionalidad": "Suizo",
+      "biografia": "Científico de la computación, miembro del 'Gang of Four' y co-creador de JUnit y Eclipse JDT."
+    },
+    "Martin Fowler": {
+      "nacionalidad": "Británico",
+      "biografia": "Consultor y autor especializado en arquitectura de software, refactorización y metodologías ágiles."
+    },
+    "Ian Sommerville": {
+      "nacionalidad": "Británico",
+      "biografia": "Profesor emérito de la Universidad de St Andrews, referente en ingeniería de software y sistemas críticos."
+    },
+    "Frederick P. Brooks": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Arquitecto del IBM System/360 y ganador del Premio Turing en 1999."
+    },
+    "Eric Evans": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Consultor de software que introdujo el enfoque Domain-Driven Design."
+    },
+    "Steve McConnell": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Autor y consultor en construcción de software y estimación de proyectos."
+    },
+    "Eric Freeman": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Científico de la computación y coautor de la serie Head First de O'Reilly."
+    },
+    "Thomas H. Cormen": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Profesor de Dartmouth College y coautor del libro de algoritmos más usado en universidades."
+    },
+    "Donald E. Knuth": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Profesor emérito de Stanford, creador de TeX y padre del análisis de algoritmos."
+    },
+    "Harold Abelson": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Profesor del MIT, pionero en educación en computación y cofundador de Creative Commons."
+    },
+    "Stuart Russell": {
+      "nacionalidad": "Británico",
+      "biografia": "Profesor de la Universidad de California en Berkeley, investigador líder en inteligencia artificial."
+    },
+    "Andrew S. Tanenbaum": {
+      "nacionalidad": "Neerlandés-estadounidense",
+      "biografia": "Profesor de la Vrije Universiteit Amsterdam y creador del sistema operativo MINIX."
+    },
+    "Brian W. Kernighan": {
+      "nacionalidad": "Canadiense",
+      "biografia": "Científico de Bell Labs, coautor del lenguaje AWK y del libro clásico de C."
+    },
+    "Abraham Silberschatz": {
+      "nacionalidad": "Israelí-estadounidense",
+      "biografia": "Profesor de Yale, referente en sistemas operativos y bases de datos."
+    },
+    "Ian Goodfellow": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Investigador en aprendizaje profundo e inventor de las redes generativas antagónicas (GAN)."
+    },
+    "Eric Matthes": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Profesor de ciencias y programación, autor de bestsellers sobre Python."
+    },
+    "Marijn Haverbeke": {
+      "nacionalidad": "Neerlandés",
+      "biografia": "Programador y autor, creador de CodeMirror y ProseMirror."
+    },
+    "Alfred V. Aho": {
+      "nacionalidad": "Canadiense",
+      "biografia": "Profesor de Columbia, Premio Turing 2020 por sus aportes a compiladores."
+    },
+    "Michael Spivak": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Matemático especialista en geometría diferencial y autor de textos clásicos de cálculo."
+    },
+    "James Stewart": {
+      "nacionalidad": "Canadiense",
+      "biografia": "Matemático de la Universidad McMaster, autor de la serie de cálculo más vendida del mundo."
+    },
+    "Gilbert Strang": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Profesor del MIT, reconocido por sus cursos abiertos de álgebra lineal."
+    },
+    "Ronald L. Graham": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Matemático pionero en matemática discreta y teoría de Ramsey."
+    },
+    "Kenneth H. Rosen": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Matemático e investigador de AT&T Bell Labs, autor de textos de matemática discreta."
+    },
+    "George Pólya": {
+      "nacionalidad": "Húngaro",
+      "biografia": "Matemático de Stanford, conocido por sus aportes a la heurística y resolución de problemas."
+    },
+    "Douglas R. Hofstadter": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Científico cognitivo, ganador del Premio Pulitzer por Gödel, Escher, Bach."
+    },
+    "G. H. Hardy": {
+      "nacionalidad": "Británico",
+      "biografia": "Matemático de Cambridge especializado en teoría de números y análisis."
+    },
+    "Stephen Hawking": {
+      "nacionalidad": "Británico",
+      "biografia": "Físico teórico y cosmólogo, célebre por sus trabajos sobre agujeros negros."
+    },
+    "Richard P. Feynman": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Físico, Premio Nobel 1965 por la electrodinámica cuántica y gran divulgador."
+    },
+    "Carl Sagan": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Astrónomo y divulgador científico, creador de la serie Cosmos."
+    },
+    "Raymond A. Serway": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Físico y profesor, autor de textos universitarios de física ampliamente usados."
+    },
+    "Brian Greene": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Físico teórico de Columbia, especialista en teoría de cuerdas."
+    },
+    "Albert Einstein": {
+      "nacionalidad": "Alemán",
+      "biografia": "Físico teórico, creador de la teoría de la relatividad y Premio Nobel 1921."
+    },
+    "David Halliday": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Físico de la Universidad de Pittsburgh y autor de textos clásicos de física."
+    },
+    "Gabriel García Márquez": {
+      "nacionalidad": "Colombiano",
+      "biografia": "Novelista y periodista, Premio Nobel de Literatura 1982, máximo exponente del realismo mágico."
+    },
+    "Mario Vargas Llosa": {
+      "nacionalidad": "Peruano",
+      "biografia": "Novelista arequipeño, Premio Nobel de Literatura 2010 y figura del boom latinoamericano."
+    },
+    "José María Arguedas": {
+      "nacionalidad": "Peruano",
+      "biografia": "Escritor y antropólogo andahuaylino, gran narrador del mundo andino."
+    },
+    "Julio Cortázar": {
+      "nacionalidad": "Argentino",
+      "biografia": "Escritor y traductor, maestro del cuento fantástico y figura del boom."
+    },
+    "Jorge Luis Borges": {
+      "nacionalidad": "Argentino",
+      "biografia": "Escritor y ensayista, una de las figuras más influyentes de la literatura del siglo XX."
+    },
+    "Juan Rulfo": {
+      "nacionalidad": "Mexicano",
+      "biografia": "Escritor y fotógrafo, autor de obras fundamentales de la narrativa hispanoamericana."
+    },
+    "Miguel de Cervantes": {
+      "nacionalidad": "Español",
+      "biografia": "Novelista y dramaturgo del Siglo de Oro, autor de la primera novela moderna."
+    },
+    "César Vallejo": {
+      "nacionalidad": "Peruano",
+      "biografia": "Poeta liberteño, considerado uno de los grandes innovadores de la poesía del siglo XX."
+    },
+    "George Orwell": {
+      "nacionalidad": "Británico",
+      "biografia": "Novelista y ensayista, crítico del totalitarismo."
+    },
+    "Antoine de Saint-Exupéry": {
+      "nacionalidad": "Francés",
+      "biografia": "Aviador y escritor, autor de una de las obras más traducidas del mundo."
+    },
+    "Yuval Noah Harari": {
+      "nacionalidad": "Israelí",
+      "biografia": "Historiador de la Universidad Hebrea de Jerusalén y divulgador."
+    },
+    "Jared Diamond": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Geógrafo y biólogo evolutivo, Premio Pulitzer 1998."
+    },
+    "Inca Garcilaso de la Vega": {
+      "nacionalidad": "Peruano",
+      "biografia": "Cronista cusqueño mestizo, primer gran escritor peruano."
+    },
+    "Eduardo Galeano": {
+      "nacionalidad": "Uruguayo",
+      "biografia": "Periodista y escritor, cronista de la historia latinoamericana."
+    },
+    "José Carlos Mariátegui": {
+      "nacionalidad": "Peruano",
+      "biografia": "Pensador y periodista moqueguano, fundador de la revista Amauta."
+    },
+    "Adam Smith": {
+      "nacionalidad": "Escocés",
+      "biografia": "Economista y filósofo, padre de la economía política clásica."
+    },
+    "Thomas Piketty": {
+      "nacionalidad": "Francés",
+      "biografia": "Economista de la Paris School of Economics especializado en desigualdad."
+    },
+    "Daniel Kahneman": {
+      "nacionalidad": "Israelí-estadounidense",
+      "biografia": "Psicólogo, Premio Nobel de Economía 2002 por la economía conductual."
+    },
+    "Steven D. Levitt": {
+      "nacionalidad": "Estadounidense",
+      "biografia": "Economista de la Universidad de Chicago, ganador de la medalla John Bates Clark."
+    },
+    "Hernando de Soto": {
+      "nacionalidad": "Peruano",
+      "biografia": "Economista arequipeño, fundador del Instituto Libertad y Democracia."
+    },
+    "Friedrich Nietzsche": {
+      "nacionalidad": "Alemán",
+      "biografia": "Filósofo y filólogo, crítico de la moral y la cultura occidental."
+    },
+    "Jostein Gaarder": {
+      "nacionalidad": "Noruego",
+      "biografia": "Escritor y profesor de filosofía, autor de novelas de divulgación filosófica."
+    },
+    "Immanuel Kant": {
+      "nacionalidad": "Alemán",
+      "biografia": "Filósofo de la Ilustración, figura central de la filosofía moderna."
+    },
+    "Jean-Paul Sartre": {
+      "nacionalidad": "Francés",
+      "biografia": "Filósofo y escritor, principal exponente del existencialismo."
+    },
+    "Platón": {
+      "nacionalidad": "Griego",
+      "biografia": "Filósofo de la Antigua Grecia, discípulo de Sócrates y fundador de la Academia."
+    }
+  },
+  "libros": [
+    {
+      "titulo": "Clean Code",
+      "autor": "Robert C. Martin",
+      "editorial": "Prentice Hall",
+      "anio": 2008,
+      "categoria": "ingenieria",
+      "isbn_ol": "9782326002272",
+      "portada_url": "https://covers.openlibrary.org/b/id/8065615-L.jpg"
+    },
+    {
+      "titulo": "Clean Architecture",
+      "autor": "Robert C. Martin",
+      "editorial": "Prentice Hall",
+      "anio": 2017,
+      "categoria": "ingenieria",
+      "isbn_ol": "9780134494326",
+      "portada_url": "https://covers.openlibrary.org/b/id/8605114-L.jpg"
+    },
+    {
+      "titulo": "The Pragmatic Programmer",
+      "autor": "Andrew Hunt",
+      "editorial": "Addison-Wesley",
+      "anio": 1999,
+      "categoria": "ingenieria",
+      "isbn_ol": "9785342616224",
+      "portada_url": "https://covers.openlibrary.org/b/id/10143650-L.jpg"
+    },
+    {
+      "titulo": "Design Patterns",
+      "autor": "Erich Gamma",
+      "editorial": "Addison-Wesley",
+      "anio": 1994,
+      "categoria": "ingenieria",
+      "isbn_ol": "9780201455632",
+      "portada_url": "https://covers.openlibrary.org/b/id/13750918-L.jpg"
+    },
+    {
+      "titulo": "Refactoring",
+      "autor": "Martin Fowler",
+      "editorial": "Addison-Wesley",
+      "anio": 1999,
+      "categoria": "ingenieria",
+      "isbn_ol": "9780201485677",
+      "portada_url": "https://covers.openlibrary.org/b/id/7087623-L.jpg"
+    },
+    {
+      "titulo": "Ingeniería de Software",
+      "autor": "Ian Sommerville",
+      "editorial": "Pearson",
+      "anio": 2011,
+      "categoria": "ingenieria",
+      "isbn_ol": "9780321210265",
+      "portada_url": "https://covers.openlibrary.org/b/id/3973371-L.jpg"
+    },
+    {
+      "titulo": "The Mythical Man-Month",
+      "autor": "Frederick P. Brooks",
+      "editorial": "Addison-Wesley",
+      "anio": 1975,
+      "categoria": "ingenieria",
+      "isbn_ol": "9787115156174",
+      "portada_url": "https://covers.openlibrary.org/b/id/6915361-L.jpg"
+    },
+    {
+      "titulo": "Domain-Driven Design",
+      "autor": "Eric Evans",
+      "editorial": "Addison-Wesley",
+      "anio": 2003,
+      "categoria": "ingenieria",
+      "isbn_ol": "9780321125217",
+      "portada_url": "https://covers.openlibrary.org/b/id/5548424-L.jpg"
+    },
+    {
+      "titulo": "Code Complete",
+      "autor": "Steve McConnell",
+      "editorial": "Microsoft Press",
+      "anio": 2004,
+      "categoria": "ingenieria",
+      "isbn_ol": "9780735691254",
+      "portada_url": "https://covers.openlibrary.org/b/id/461500-L.jpg"
+    },
+    {
+      "titulo": "Head First Design Patterns",
+      "autor": "Eric Freeman",
+      "editorial": "O'Reilly Media",
+      "anio": 2004,
+      "categoria": "ingenieria",
+      "isbn_ol": "9781449331498",
+      "portada_url": "https://covers.openlibrary.org/b/id/388950-L.jpg"
+    },
+    {
+      "titulo": "Introducción a los Algoritmos",
+      "autor": "Thomas H. Cormen",
+      "editorial": "MIT Press",
+      "anio": 2009,
+      "categoria": "computacion",
+      "isbn_ol": "9788120340077",
+      "portada_url": "https://covers.openlibrary.org/b/id/2341462-L.jpg"
+    },
+    {
+      "titulo": "The Art of Computer Programming",
+      "autor": "Donald E. Knuth",
+      "editorial": "Addison-Wesley",
+      "anio": 1968,
+      "categoria": "computacion",
+      "isbn_ol": "9780133488784",
+      "portada_url": "https://covers.openlibrary.org/b/id/136600-L.jpg"
+    },
+    {
+      "titulo": "Structure and Interpretation of Computer Programs",
+      "autor": "Harold Abelson",
+      "editorial": "MIT Press",
+      "anio": 1985,
+      "categoria": "computacion",
+      "isbn_ol": "9780070004221",
+      "portada_url": "https://covers.openlibrary.org/b/id/149338-L.jpg"
+    },
+    {
+      "titulo": "Inteligencia Artificial: Un Enfoque Moderno",
+      "autor": "Stuart Russell",
+      "editorial": "Pearson",
+      "anio": 2021,
+      "categoria": "computacion",
+      "isbn_ol": "9780130803023",
+      "portada_url": "https://covers.openlibrary.org/b/id/92018-L.jpg"
+    },
+    {
+      "titulo": "Redes de Computadoras",
+      "autor": "Andrew S. Tanenbaum",
+      "editorial": "Pearson",
+      "anio": 2012,
+      "categoria": "computacion",
+      "isbn_ol": "9780130384881",
+      "portada_url": "https://covers.openlibrary.org/b/id/9378629-L.jpg"
+    },
+    {
+      "titulo": "Sistemas Operativos Modernos",
+      "autor": "Andrew S. Tanenbaum",
+      "editorial": "Pearson",
+      "anio": 2015,
+      "categoria": "computacion",
+      "isbn_ol": "9789332575776",
+      "portada_url": "https://covers.openlibrary.org/b/id/9378721-L.jpg"
+    },
+    {
+      "titulo": "The C Programming Language",
+      "autor": "Brian W. Kernighan",
+      "editorial": "Prentice Hall",
+      "anio": 1978,
+      "categoria": "computacion",
+      "isbn_ol": "9785279004737",
+      "portada_url": "https://covers.openlibrary.org/b/id/6684943-L.jpg"
+    },
+    {
+      "titulo": "Fundamentos de Bases de Datos",
+      "autor": "Abraham Silberschatz",
+      "editorial": "McGraw-Hill",
+      "anio": 2020,
+      "categoria": "computacion",
+      "isbn_ol": "9780070310865",
+      "portada_url": "https://covers.openlibrary.org/b/id/54871-L.jpg"
+    },
+    {
+      "titulo": "Deep Learning",
+      "autor": "Ian Goodfellow",
+      "editorial": "MIT Press",
+      "anio": 2016,
+      "categoria": "computacion",
+      "isbn_ol": "9780262337373",
+      "portada_url": "https://covers.openlibrary.org/b/id/8086288-L.jpg"
+    },
+    {
+      "titulo": "Python Crash Course",
+      "autor": "Eric Matthes",
+      "editorial": "No Starch Press",
+      "anio": 2023,
+      "categoria": "computacion",
+      "isbn_ol": "9781593279288",
+      "portada_url": "https://covers.openlibrary.org/b/id/8800209-L.jpg"
+    },
+    {
+      "titulo": "Eloquent JavaScript",
+      "autor": "Marijn Haverbeke",
+      "editorial": "No Starch Press",
+      "anio": 2024,
+      "categoria": "computacion",
+      "isbn_ol": "9781593276614",
+      "portada_url": "https://covers.openlibrary.org/b/id/7082166-L.jpg"
+    },
+    {
+      "titulo": "Compiladores: Principios, Técnicas y Herramientas",
+      "autor": "Alfred V. Aho",
+      "editorial": "Pearson",
+      "anio": 2007,
+      "categoria": "computacion",
+      "isbn_ol": "9781292024349",
+      "portada_url": "https://covers.openlibrary.org/b/id/134087-L.jpg"
+    },
+    {
+      "titulo": "Calculus",
+      "autor": "Michael Spivak",
+      "editorial": "Publish or Perish",
+      "anio": 1967,
+      "categoria": "matematica",
+      "isbn_ol": "9780805390186",
+      "portada_url": "https://covers.openlibrary.org/b/id/8626015-L.jpg"
+    },
+    {
+      "titulo": "Cálculo de una Variable: Trascendentes Tempranas",
+      "autor": "James Stewart",
+      "editorial": "Cengage Learning",
+      "anio": 2021,
+      "categoria": "matematica",
+      "isbn_ol": "9780534362980",
+      "portada_url": "https://covers.openlibrary.org/b/id/4664805-L.jpg"
+    },
+    {
+      "titulo": "Linear Algebra and Its Applications",
+      "autor": "Gilbert Strang",
+      "editorial": "Cengage Learning",
+      "anio": 2006,
+      "categoria": "matematica",
+      "isbn_ol": "9780126736601",
+      "portada_url": "https://covers.openlibrary.org/b/id/115083-L.jpg"
+    },
+    {
+      "titulo": "Concrete Mathematics",
+      "autor": "Ronald L. Graham",
+      "editorial": "Addison-Wesley",
+      "anio": 1989,
+      "categoria": "matematica",
+      "isbn_ol": "9782711748242",
+      "portada_url": "https://covers.openlibrary.org/b/id/135182-L.jpg"
+    },
+    {
+      "titulo": "Matemática Discreta y sus Aplicaciones",
+      "autor": "Kenneth H. Rosen",
+      "editorial": "McGraw-Hill",
+      "anio": 2019,
+      "categoria": "matematica",
+      "isbn_ol": "9780070539655",
+      "portada_url": "https://covers.openlibrary.org/b/id/7083171-L.jpg"
+    },
+    {
+      "titulo": "How to Solve It",
+      "autor": "George Pólya",
+      "editorial": "Princeton University Press",
+      "anio": 1945,
+      "categoria": "matematica",
+      "isbn_ol": "9780691195650",
+      "portada_url": "https://covers.openlibrary.org/b/id/8404335-L.jpg"
+    },
+    {
+      "titulo": "Gödel, Escher, Bach",
+      "autor": "Douglas R. Hofstadter",
+      "editorial": "Basic Books",
+      "anio": 1979,
+      "categoria": "matematica",
+      "isbn_ol": "9789758240388",
+      "portada_url": "https://covers.openlibrary.org/b/id/14368453-L.jpg"
+    },
+    {
+      "titulo": "A Mathematician's Apology",
+      "autor": "G. H. Hardy",
+      "editorial": "Cambridge University Press",
+      "anio": 1940,
+      "categoria": "matematica",
+      "isbn_ol": "9781107390584",
+      "portada_url": "https://covers.openlibrary.org/b/id/9753744-L.jpg"
+    },
+    {
+      "titulo": "Breve Historia del Tiempo",
+      "autor": "Stephen Hawking",
+      "editorial": "Bantam Books",
+      "anio": 1988,
+      "categoria": "fisica",
+      "isbn_ol": "9789607023025",
+      "portada_url": "https://covers.openlibrary.org/b/id/10432365-L.jpg"
+    },
+    {
+      "titulo": "The Feynman Lectures on Physics",
+      "autor": "Richard P. Feynman",
+      "editorial": "Addison-Wesley",
+      "anio": 1964,
+      "categoria": "fisica",
+      "isbn_ol": "9780805390490",
+      "portada_url": "https://covers.openlibrary.org/b/id/582109-L.jpg"
+    },
+    {
+      "titulo": "Cosmos",
+      "autor": "Carl Sagan",
+      "editorial": "Random House",
+      "anio": 1980,
+      "categoria": "fisica",
+      "isbn_ol": "9781537058504",
+      "portada_url": "https://covers.openlibrary.org/b/id/8283901-L.jpg"
+    },
+    {
+      "titulo": "Física para Ciencias e Ingeniería",
+      "autor": "Raymond A. Serway",
+      "editorial": "Cengage Learning",
+      "anio": 2018,
+      "categoria": "fisica",
+      "isbn_ol": "9780030164880",
+      "portada_url": "https://covers.openlibrary.org/b/id/5026455-L.jpg"
+    },
+    {
+      "titulo": "The Elegant Universe",
+      "autor": "Brian Greene",
+      "editorial": "W. W. Norton",
+      "anio": 1999,
+      "categoria": "fisica",
+      "isbn_ol": "9781446477779",
+      "portada_url": "https://covers.openlibrary.org/b/id/1007630-L.jpg"
+    },
+    {
+      "titulo": "Sobre la Teoría de la Relatividad",
+      "autor": "Albert Einstein",
+      "editorial": "Alianza Editorial",
+      "anio": 1916,
+      "categoria": "fisica",
+      "isbn_ol": "9798586492951",
+      "portada_url": "https://covers.openlibrary.org/b/id/10862312-L.jpg"
+    },
+    {
+      "titulo": "Fundamentos de Física",
+      "autor": "David Halliday",
+      "editorial": "Wiley",
+      "anio": 2021,
+      "categoria": "fisica",
+      "isbn_ol": "9780471105589",
+      "portada_url": "https://covers.openlibrary.org/b/id/1246724-L.jpg"
+    },
+    {
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "editorial": "Editorial Sudamericana",
+      "anio": 1967,
+      "categoria": "literatura",
+      "isbn_ol": "9789580431039",
+      "portada_url": "https://covers.openlibrary.org/b/id/12627383-L.jpg"
+    },
+    {
+      "titulo": "El amor en los tiempos del cólera",
+      "autor": "Gabriel García Márquez",
+      "editorial": "Oveja Negra",
+      "anio": 1985,
+      "categoria": "literatura",
+      "isbn_ol": "9783462032055",
+      "portada_url": "https://covers.openlibrary.org/b/id/10096404-L.jpg"
+    },
+    {
+      "titulo": "La ciudad y los perros",
+      "autor": "Mario Vargas Llosa",
+      "editorial": "Seix Barral",
+      "anio": 1963,
+      "categoria": "literatura",
+      "isbn_ol": "9789681903978",
+      "portada_url": "https://covers.openlibrary.org/b/id/3221667-L.jpg"
+    },
+    {
+      "titulo": "Conversación en La Catedral",
+      "autor": "Mario Vargas Llosa",
+      "editorial": "Seix Barral",
+      "anio": 1969,
+      "categoria": "literatura",
+      "isbn_ol": "9788490625620",
+      "portada_url": "https://covers.openlibrary.org/b/id/12532400-L.jpg"
+    },
+    {
+      "titulo": "Los ríos profundos",
+      "autor": "José María Arguedas",
+      "editorial": "Editorial Losada",
+      "anio": 1958,
+      "categoria": "literatura",
+      "isbn_ol": "9788472326491",
+      "portada_url": "https://covers.openlibrary.org/b/id/7991279-L.jpg"
+    },
+    {
+      "titulo": "Rayuela",
+      "autor": "Julio Cortázar",
+      "editorial": "Editorial Sudamericana",
+      "anio": 1963,
+      "categoria": "literatura",
+      "isbn_ol": "9788432221552",
+      "portada_url": "https://covers.openlibrary.org/b/id/1047466-L.jpg"
+    },
+    {
+      "titulo": "Ficciones",
+      "autor": "Jorge Luis Borges",
+      "editorial": "Editorial Sur",
+      "anio": 1944,
+      "categoria": "literatura",
+      "isbn_ol": "9788432204814",
+      "portada_url": "https://covers.openlibrary.org/b/id/10832290-L.jpg"
+    },
+    {
+      "titulo": "Pedro Páramo",
+      "autor": "Juan Rulfo",
+      "editorial": "Fondo de Cultura Económica",
+      "anio": 1955,
+      "categoria": "literatura",
+      "isbn_ol": "9781781253168",
+      "portada_url": "https://covers.openlibrary.org/b/id/5419076-L.jpg"
+    },
+    {
+      "titulo": "Don Quijote de la Mancha",
+      "autor": "Miguel de Cervantes",
+      "editorial": "Real Academia Española",
+      "anio": 1605,
+      "categoria": "literatura",
+      "isbn_ol": "9781151119230",
+      "portada_url": "https://covers.openlibrary.org/b/id/14428305-L.jpg"
+    },
+    {
+      "titulo": "Los heraldos negros",
+      "autor": "César Vallejo",
+      "editorial": "Editorial Losada",
+      "anio": 1918,
+      "categoria": "literatura",
+      "isbn_ol": "9781523986002",
+      "portada_url": "https://covers.openlibrary.org/b/id/11773080-L.jpg"
+    },
+    {
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "editorial": "Secker & Warburg",
+      "anio": 1949,
+      "categoria": "literatura",
+      "isbn_ol": "9789390575220",
+      "portada_url": "https://covers.openlibrary.org/b/id/10524365-L.jpg"
+    },
+    {
+      "titulo": "El principito",
+      "autor": "Antoine de Saint-Exupéry",
+      "editorial": "Salamandra",
+      "anio": 1943,
+      "categoria": "literatura",
+      "isbn_ol": "9783125971400",
+      "portada_url": "https://covers.openlibrary.org/b/id/10708272-L.jpg"
+    },
+    {
+      "titulo": "Sapiens: De animales a dioses",
+      "autor": "Yuval Noah Harari",
+      "editorial": "Debate",
+      "anio": 2011,
+      "categoria": "historia",
+      "isbn_ol": "9780062316110",
+      "portada_url": "https://covers.openlibrary.org/b/id/8634250-L.jpg"
+    },
+    {
+      "titulo": "Armas, gérmenes y acero",
+      "autor": "Jared Diamond",
+      "editorial": "Debate",
+      "anio": 1997,
+      "categoria": "historia",
+      "isbn_ol": "9781586638634",
+      "portada_url": "https://covers.openlibrary.org/b/id/7884018-L.jpg"
+    },
+    {
+      "titulo": "Comentarios Reales de los Incas",
+      "autor": "Inca Garcilaso de la Vega",
+      "editorial": "Fondo de Cultura Económica",
+      "anio": 1609,
+      "categoria": "historia",
+      "isbn_ol": "9789684329560",
+      "portada_url": "https://covers.openlibrary.org/b/id/12641746-L.jpg"
+    },
+    {
+      "titulo": "Las venas abiertas de América Latina",
+      "autor": "Eduardo Galeano",
+      "editorial": "Siglo XXI",
+      "anio": 1971,
+      "categoria": "historia",
+      "isbn_ol": "9789974620155",
+      "portada_url": "https://covers.openlibrary.org/b/id/5416334-L.jpg"
+    },
+    {
+      "titulo": "7 ensayos de interpretación de la realidad peruana",
+      "autor": "José Carlos Mariátegui",
+      "editorial": "Amauta",
+      "anio": 1928,
+      "categoria": "historia",
+      "isbn_ol": "9788474230017",
+      "portada_url": "https://covers.openlibrary.org/b/id/7955505-L.jpg"
+    },
+    {
+      "titulo": "La riqueza de las naciones",
+      "autor": "Adam Smith",
+      "editorial": "Alianza Editorial",
+      "anio": 1776,
+      "categoria": "economia",
+      "isbn_ol": "9780226763743",
+      "portada_url": "https://covers.openlibrary.org/b/id/12816911-L.jpg"
+    },
+    {
+      "titulo": "El capital en el siglo XXI",
+      "autor": "Thomas Piketty",
+      "editorial": "Fondo de Cultura Económica",
+      "anio": 2013,
+      "categoria": "economia",
+      "isbn_ol": "9781784786144",
+      "portada_url": "https://covers.openlibrary.org/b/id/10103429-L.jpg"
+    },
+    {
+      "titulo": "Pensar rápido, pensar despacio",
+      "autor": "Daniel Kahneman",
+      "editorial": "Debate",
+      "anio": 2011,
+      "categoria": "economia",
+      "isbn_ol": "9787508633558",
+      "portada_url": "https://covers.openlibrary.org/b/id/13290711-L.jpg"
+    },
+    {
+      "titulo": "Freakonomics",
+      "autor": "Steven D. Levitt",
+      "editorial": "Ediciones B",
+      "anio": 2005,
+      "categoria": "economia",
+      "isbn_ol": "9781554686360",
+      "portada_url": "https://covers.openlibrary.org/b/id/11172914-L.jpg"
+    },
+    {
+      "titulo": "El otro sendero",
+      "autor": "Hernando de Soto",
+      "editorial": "Instituto Libertad y Democracia",
+      "anio": 1986,
+      "categoria": "economia",
+      "isbn_ol": "9780465016105",
+      "portada_url": "https://covers.openlibrary.org/b/id/2041888-L.jpg"
+    },
+    {
+      "titulo": "Así habló Zaratustra",
+      "autor": "Friedrich Nietzsche",
+      "editorial": "Alianza Editorial",
+      "anio": 1883,
+      "categoria": "filosofia",
+      "isbn_ol": "9780368886317",
+      "portada_url": "https://covers.openlibrary.org/b/id/11161281-L.jpg"
+    },
+    {
+      "titulo": "El mundo de Sofía",
+      "autor": "Jostein Gaarder",
+      "editorial": "Siruela",
+      "anio": 1991,
+      "categoria": "filosofia",
+      "isbn_ol": "9780752818672",
+      "portada_url": "https://covers.openlibrary.org/b/id/10563354-L.jpg"
+    },
+    {
+      "titulo": "Crítica de la razón pura",
+      "autor": "Immanuel Kant",
+      "editorial": "Taurus",
+      "anio": 1781,
+      "categoria": "filosofia",
+      "isbn_ol": "9780521657297",
+      "portada_url": "https://covers.openlibrary.org/b/id/8462052-L.jpg"
+    },
+    {
+      "titulo": "El existencialismo es un humanismo",
+      "autor": "Jean-Paul Sartre",
+      "editorial": "Edhasa",
+      "anio": 1946,
+      "categoria": "filosofia",
+      "isbn_ol": "9780300115468",
+      "portada_url": "https://covers.openlibrary.org/b/id/2355635-L.jpg"
+    },
+    {
+      "titulo": "La República",
+      "autor": "Platón",
+      "editorial": "Gredos",
+      "anio": 1986,
+      "categoria": "filosofia",
+      "isbn_ol": "9780511897856",
+      "portada_url": "https://covers.openlibrary.org/b/id/14377522-L.jpg"
+    }
+  ]
+}

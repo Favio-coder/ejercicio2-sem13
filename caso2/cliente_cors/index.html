@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Cliente externo CORS · TecnoMarket</title>
+  <style>
+    body { font-family: Segoe UI, system-ui, sans-serif; background: #0b1020; color: #e2e8f0; margin: 0; padding: 2rem; }
+    .card { max-width: 1000px; margin: 0 auto; background: #141b33; border-radius: 18px; padding: 1.6rem 2rem; border: 1px solid #253055; }
+    h1 { margin: 0 0 .3rem; font-size: 1.5rem; }
+    .origen { font-family: Consolas, monospace; background: #253055; padding: .2rem .5rem; border-radius: 6px; color: #18c8ff; }
+    .estado { margin: 1.2rem 0; padding: 1rem 1.2rem; border-radius: 12px; font-weight: 600; }
+    .ok { background: rgba(22,163,74,.15); color: #4ade80; }
+    .error { background: rgba(225,29,72,.15); color: #fb7185; }
+    ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; list-style: none; padding: 0; }
+    li { display: flex; gap: .7rem; align-items: center; background: #fff; color: #0f172a; border-radius: 12px; padding: .6rem; }
+    li img { width: 56px; height: 56px; object-fit: contain; }
+    pre { background: #0c0c0c; color: #e5e5e5; padding: 1rem; border-radius: 10px; font-size: .85rem; overflow: auto; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Cliente externo (simula https://app.tecnomarket.pe)</h1>
+    <p>Página servida desde <span class="origen" id="origen"></span> consumiendo <span class="origen" id="api"></span>.</p>
+    <div id="estado" class="estado">Consultando…</div>
+    <ul id="productos"></ul>
+    <pre id="detalle"></pre>
+  </div>
+  <script>
+    const api = new URLSearchParams(location.search).get("api") || "http://127.0.0.1:8000";
+    document.getElementById("origen").textContent = location.origin;
+    document.getElementById("api").textContent = api + "/api/productos/";
+    fetch(api + "/api/productos/?categoria=laptops&ordering=-precio&page_size=6", { credentials: "include" })
+      .then(async (r) => {
+        const data = await r.json();
+        document.getElementById("estado").className = "estado ok";
+        document.getElementById("estado").textContent = `✅ CORS permitido: HTTP ${r.status} · ${data.count} laptops recibidas`;
+        document.getElementById("productos").innerHTML = data.results.map((p) =>
+          `<li><img src="${p.imagenes[0].url}" alt=""><div><b>${p.nombre}</b><br><small>S/ ${p.precio_con_descuento}</small></div></li>`).join("");
+        document.getElementById("detalle").textContent = `fetch("${api}/api/productos/?categoria=laptops&ordering=-precio&page_size=6", { credentials: "include" })\n→ status ${r.status} ${r.statusText}`;
+      })
+      .catch((e) => {
+        document.getElementById("estado").className = "estado error";
+        document.getElementById("estado").textContent = `❌ Bloqueado por CORS: ${e} (origen ${location.origin} no permitido)`;
+      });
+  </script>
+</body>
+</html>

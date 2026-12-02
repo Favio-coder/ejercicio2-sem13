@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "caso1-biblioteca",
+      "runtimeExecutable": "D:\\Universidad\\Cursos\\Desarrollo de Aplicaciones Web\\Semana 13\\Ejercicio2\\caso1\\venv\\Scripts\\python.exe",
+      "runtimeArgs": ["D:\\Universidad\\Cursos\\Desarrollo de Aplicaciones Web\\Semana 13\\Ejercicio2\\caso1\\manage.py", "runserver", "8001", "--noreload"],
+      "port": 8001
+    },
+    {
+      "name": "caso2-tecnomarket",
+      "runtimeExecutable": "D:\\Universidad\\Cursos\\Desarrollo de Aplicaciones Web\\Semana 13\\Ejercicio2\\caso2\\venv\\Scripts\\python.exe",
+      "runtimeArgs": ["D:\\Universidad\\Cursos\\Desarrollo de Aplicaciones Web\\Semana 13\\Ejercicio2\\caso2\\manage.py", "runserver", "8002", "--noreload"],
+      "port": 8002
+    }
+  ]
+}

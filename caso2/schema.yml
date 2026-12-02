@@ -1,0 +1,2724 @@
+openapi: 3.0.3
+info:
+  title: API TecnoMarket Perú
+  version: 1.0.0
+  description: |-
+    API RESTful del e-commerce de productos tecnológicos TecnoMarket Perú: catálogo, carrito, órdenes, reseñas, marketplace y webhooks.
+
+    **Autenticación:** `Authorization: Token <token>` (`POST /api/auth/token/`) o `Authorization: Bearer <jwt>` (`POST /api/auth/jwt/`).
+paths:
+  /api/auth/jwt/:
+    post:
+      operationId: auth_jwt_create
+      description: |-
+        Takes a set of user credentials and returns an access and refresh JSON web
+        token pair to prove the authentication of those credentials.
+      tags:
+      - auth
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TokenObtainPairRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/TokenObtainPairRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/TokenObtainPairRequest'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TokenObtainPair'
+          description: ''
+  /api/auth/jwt/refresh/:
+    post:
+      operationId: auth_jwt_refresh_create
+      description: |-
+        Takes a refresh type JSON web token and returns an access type JSON web
+        token if the refresh token is valid.
+      tags:
+      - auth
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TokenRefreshRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/TokenRefreshRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/TokenRefreshRequest'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TokenRefresh'
+          description: ''
+  /api/auth/logout/:
+    post:
+      operationId: auth_logout_create
+      summary: Cerrar sesión (revoca el token)
+      tags:
+      - Autenticación
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/auth/registro/:
+    post:
+      operationId: auth_registro_create
+      summary: Registro de clientes
+      tags:
+      - Autenticación
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RegistroRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/RegistroRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/RegistroRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '201':
+          description: token y usuario creado
+  /api/auth/token/:
+    post:
+      operationId: auth_token_create
+      summary: Obtener token DRF (login)
+      tags:
+      - Autenticación
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LoginRequest'
+            examples:
+              Cliente:
+                value:
+                  username: cliente1
+                  password: Tecno2026!
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/LoginRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/LoginRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: token, expira y datos del usuario
+  /api/carrito/:
+    get:
+      operationId: carrito_list
+      description: Carrito del usuario autenticado (solo el propietario puede verlo/modificarlo).
+      summary: Ver carrito actual
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Qué campo usar para ordenar los resultados.
+        schema:
+          type: string
+      - name: search
+        required: false
+        in: query
+        description: Un término de búsqueda.
+        schema:
+          type: string
+      tags:
+      - Carrito
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Carrito'
+          description: ''
+  /api/carrito/actualizar/:
+    post:
+      operationId: carrito_actualizar_create
+      description: Carrito del usuario autenticado (solo el propietario puede verlo/modificarlo).
+      summary: Actualizar cantidad
+      tags:
+      - Carrito
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ActualizarItemRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/ActualizarItemRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/ActualizarItemRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Carrito'
+          description: ''
+  /api/carrito/agregar/:
+    post:
+      operationId: carrito_agregar_create
+      description: Carrito del usuario autenticado (solo el propietario puede verlo/modificarlo).
+      summary: Agregar producto
+      tags:
+      - Carrito
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AgregarItemRequest'
+            examples:
+              Agregar2Unidades:
+                value:
+                  producto_id: 1
+                  cantidad: 2
+                summary: Agregar 2 unidades
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/AgregarItemRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/AgregarItemRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Carrito'
+          description: ''
+  /api/carrito/checkout/:
+    post:
+      operationId: carrito_checkout_create
+      description: Carrito del usuario autenticado (solo el propietario puede verlo/modificarlo).
+      summary: 'Checkout: convertir carrito en orden'
+      tags:
+      - Carrito
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CheckoutRequest'
+            examples:
+              Checkout:
+                value:
+                  direccion_envio: Av. Javier Prado Este 4200, Surco, Lima
+                  metodo_pago: culqi
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CheckoutRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CheckoutRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Orden'
+          description: ''
+        '429':
+          description: Más de 10 checkouts por hora
+  /api/carrito/cupon/:
+    post:
+      operationId: carrito_cupon_create
+      description: Carrito del usuario autenticado (solo el propietario puede verlo/modificarlo).
+      summary: Aplicar cupón de descuento
+      tags:
+      - Carrito
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CuponRequest'
+            examples:
+              Cupón:
+                value:
+                  codigo: CYBERWOW
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CuponRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CuponRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Carrito'
+          description: ''
+  /api/carrito/eliminar/:
+    post:
+      operationId: carrito_eliminar_create
+      description: Carrito del usuario autenticado (solo el propietario puede verlo/modificarlo).
+      summary: Eliminar producto del carrito
+      tags:
+      - Carrito
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ItemProductoRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/ItemProductoRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/ItemProductoRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Carrito'
+          description: ''
+  /api/carrito/vaciar/:
+    post:
+      operationId: carrito_vaciar_create
+      description: Carrito del usuario autenticado (solo el propietario puede verlo/modificarlo).
+      summary: Vaciar carrito completo
+      tags:
+      - Carrito
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Carrito'
+          description: ''
+  /api/categorias/:
+    get:
+      operationId: categorias_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Qué campo usar para ordenar los resultados.
+        schema:
+          type: string
+      - name: search
+        required: false
+        in: query
+        description: Un término de búsqueda.
+        schema:
+          type: string
+      tags:
+      - Categorías
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Categoria'
+          description: ''
+    post:
+      operationId: categorias_create
+      tags:
+      - Categorías
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CategoriaRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CategoriaRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CategoriaRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Categoria'
+          description: ''
+  /api/categorias/{slug}/:
+    get:
+      operationId: categorias_retrieve
+      parameters:
+      - in: path
+        name: slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - Categorías
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Categoria'
+          description: ''
+    put:
+      operationId: categorias_update
+      parameters:
+      - in: path
+        name: slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - Categorías
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CategoriaRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CategoriaRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CategoriaRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Categoria'
+          description: ''
+    patch:
+      operationId: categorias_partial_update
+      parameters:
+      - in: path
+        name: slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - Categorías
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedCategoriaRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedCategoriaRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedCategoriaRequest'
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Categoria'
+          description: ''
+    delete:
+      operationId: categorias_destroy
+      parameters:
+      - in: path
+        name: slug
+        schema:
+          type: string
+        required: true
+      tags:
+      - Categorías
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/ordenes/:
+    get:
+      operationId: ordenes_list
+      summary: Listar órdenes (LimitOffset, 50 por defecto)
+      parameters:
+      - in: query
+        name: desde
+        schema:
+          type: string
+          format: date
+      - in: query
+        name: estado
+        schema:
+          type: string
+          enum:
+          - cancelada
+          - entregada
+          - enviada
+          - pagada
+          - pendiente
+        description: |-
+          * `pendiente` - Pendiente
+          * `pagada` - Pagada
+          * `enviada` - Enviada
+          * `entregada` - Entregada
+          * `cancelada` - Cancelada
+      - in: query
+        name: hasta
+        schema:
+          type: string
+          format: date
+      - name: limit
+        required: false
+        in: query
+        description: Número de resultados a devolver por página.
+        schema:
+          type: integer
+      - in: query
+        name: metodo_pago
+        schema:
+          type: string
+          enum:
+          - contraentrega
+          - culqi
+          - mercadopago
+          - niubiz
+          - yape
+        description: |-
+          * `culqi` - Tarjeta (Culqi)
+          * `mercadopago` - MercadoPago
+          * `niubiz` - Niubiz
+          * `yape` - Yape / Plin
+          * `contraentrega` - Pago contra entrega
+      - name: offset
+        required: false
+        in: query
+        description: El índice inicial a partir del cual devolver los resultados.
+        schema:
+          type: integer
+      - name: ordering
+        required: false
+        in: query
+        description: Qué campo usar para ordenar los resultados.
+        schema:
+          type: string
+      - name: search
+        required: false
+        in: query
+        description: Un término de búsqueda.
+        schema:
+          type: string
+      - in: query
+        name: total_min
+        schema:
+          type: number
+      tags:
+      - Órdenes
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedOrdenList'
+          description: ''
+    post:
+      operationId: ordenes_create
+      summary: Crear orden desde el carrito
+      tags:
+      - Órdenes
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CheckoutRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CheckoutRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CheckoutRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Orden'
+          description: ''
+  /api/ordenes/{id}/:
+    get:
+      operationId: ordenes_retrieve
+      summary: Detalle (propietario o admin)
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este orden.
+        required: true
+      tags:
+      - Órdenes
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Orden'
+          description: ''
+    patch:
+      operationId: ordenes_partial_update
+      summary: Actualizar estado (admin/vendedor)
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este orden.
+        required: true
+      tags:
+      - Órdenes
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedOrdenEstadoRequest'
+            examples:
+              MarcarEnviada:
+                value:
+                  estado: enviada
+                summary: Marcar enviada
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedOrdenEstadoRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedOrdenEstadoRequest'
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OrdenEstado'
+          description: ''
+  /api/ordenes/{id}/cancelar/:
+    post:
+      operationId: ordenes_cancelar_create
+      summary: Cancelar orden (solo si está pendiente)
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este orden.
+        required: true
+      tags:
+      - Órdenes
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Orden'
+          description: ''
+        '400':
+          description: La orden no está pendiente
+  /api/ordenes/mis-ordenes/:
+    get:
+      operationId: ordenes_mis_ordenes_retrieve
+      summary: Órdenes del usuario autenticado
+      tags:
+      - Órdenes
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Orden'
+          description: ''
+  /api/ordenes/resumen/:
+    get:
+      operationId: ordenes_resumen_retrieve
+      summary: Reporte de ventas (solo admin)
+      tags:
+      - Órdenes
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          description: Totales por estado y ventas acumuladas
+  /api/productos/:
+    get:
+      operationId: productos_list
+      description: 'Filtros: `categoria`, `marca`, `precio_min`, `precio_max`, `disponible`.
+        Búsqueda: `search` (nombre, marca, descripción). Orden: `-precio`, `rating_promedio`,
+        `-fecha_creacion`.'
+      summary: Listar catálogo (24 por página)
+      parameters:
+      - in: query
+        name: categoria
+        schema:
+          type: string
+      - in: query
+        name: con_descuento
+        schema:
+          type: boolean
+      - in: query
+        name: disponible
+        schema:
+          type: boolean
+      - in: query
+        name: marca
+        schema:
+          type: string
+      - in: query
+        name: ordering
+        schema:
+          type: string
+        examples:
+          MásCaros:
+            value: -precio
+            summary: Más caros
+      - name: page
+        required: false
+        in: query
+        description: Un número de página dentro del conjunto de resultados paginado.
+        schema:
+          type: integer
+      - name: page_size
+        required: false
+        in: query
+        description: Número de resultados a devolver por página.
+        schema:
+          type: integer
+      - in: query
+        name: precio_max
+        schema:
+          type: number
+      - in: query
+        name: precio_min
+        schema:
+          type: number
+      - in: query
+        name: rating_min
+        schema:
+          type: number
+      - in: query
+        name: search
+        schema:
+          type: string
+        examples:
+          Gaming:
+            value: gaming laptop
+      - in: query
+        name: vendedor
+        schema:
+          type: integer
+      tags:
+      - Productos
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedProductoList'
+          description: ''
+    post:
+      operationId: productos_create
+      summary: Publicar producto (admin/vendedor)
+      tags:
+      - Productos
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProductoRequest'
+            examples:
+              NuevoProducto:
+                value:
+                  sku: TM-LAP-DELL-XPS13-16
+                  nombre: Dell XPS 13 9300 16GB/512GB
+                  descripcion: Ultrabook con pantalla InfinityEdge de 13.4" y procesador
+                    Intel Core i7.
+                  marca: Dell
+                  categoria_id: 1
+                  precio: '5599.90'
+                  descuento: 10
+                  stock: 12
+                  imagenes_urls:
+                  - https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp
+                  especificaciones:
+                    procesador: Intel Core i7-1065G7
+                    ram: 16 GB
+                    almacenamiento: 512 GB SSD
+                summary: Nuevo producto
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/ProductoRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/ProductoRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Producto'
+          description: ''
+  /api/productos/{id}/:
+    get:
+      operationId: productos_retrieve
+      summary: Detalle con especificaciones completas
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este producto.
+        required: true
+      tags:
+      - Productos
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProductoDetalle'
+          description: ''
+    put:
+      operationId: productos_update
+      summary: Actualizar (propio o admin)
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este producto.
+        required: true
+      tags:
+      - Productos
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProductoRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/ProductoRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/ProductoRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Producto'
+          description: ''
+    patch:
+      operationId: productos_partial_update
+      summary: Actualizar parcialmente (propio o admin)
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este producto.
+        required: true
+      tags:
+      - Productos
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedProductoRequest'
+            examples:
+              Oferta:
+                value:
+                  descuento: 15
+                  stock: 30
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedProductoRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedProductoRequest'
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Producto'
+          description: ''
+    delete:
+      operationId: productos_destroy
+      summary: Eliminar (solo admin)
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este producto.
+        required: true
+      tags:
+      - Productos
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/productos/{id}/reseñas/:
+    get:
+      operationId: productos_reseñas_list
+      summary: Reseñas de un producto
+      parameters:
+      - in: query
+        name: categoria
+        schema:
+          type: string
+      - in: query
+        name: con_descuento
+        schema:
+          type: boolean
+      - in: query
+        name: disponible
+        schema:
+          type: boolean
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este producto.
+        required: true
+      - in: query
+        name: marca
+        schema:
+          type: string
+      - name: ordering
+        required: false
+        in: query
+        description: Qué campo usar para ordenar los resultados.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: Un número de página dentro del conjunto de resultados paginado.
+        schema:
+          type: integer
+      - name: page_size
+        required: false
+        in: query
+        description: Número de resultados a devolver por página.
+        schema:
+          type: integer
+      - in: query
+        name: precio_max
+        schema:
+          type: number
+      - in: query
+        name: precio_min
+        schema:
+          type: number
+      - in: query
+        name: rating_min
+        schema:
+          type: number
+      - name: search
+        required: false
+        in: query
+        description: Un término de búsqueda.
+        schema:
+          type: string
+      - in: query
+        name: vendedor
+        schema:
+          type: integer
+      tags:
+      - Reseñas
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedResenaList'
+          description: ''
+  /api/productos/marcas/:
+    get:
+      operationId: productos_marcas_retrieve
+      summary: Marcas disponibles (para filtros)
+      tags:
+      - Productos
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          description: '[{"marca": "Apple", "total": 30}]'
+  /api/reseñas/:
+    get:
+      operationId: reseñas_list
+      summary: Listar reseñas (público)
+      parameters:
+      - in: query
+        name: calificacion
+        schema:
+          type: integer
+      - name: ordering
+        required: false
+        in: query
+        description: Qué campo usar para ordenar los resultados.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: Un número de página dentro del conjunto de resultados paginado.
+        schema:
+          type: integer
+      - in: query
+        name: producto
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: Un término de búsqueda.
+        schema:
+          type: string
+      - in: query
+        name: usuario
+        schema:
+          type: integer
+      tags:
+      - Reseñas
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedResenaList'
+          description: ''
+    post:
+      operationId: reseñas_create
+      summary: Crear reseña (comprador verificado)
+      tags:
+      - Reseñas
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ResenaRequest'
+            examples:
+              Reseña:
+                value:
+                  producto: 3
+                  calificacion: 5
+                  titulo: Excelente
+                  comentario: Llegó en 3 días a Huancayo y funciona perfecto.
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/ResenaRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/ResenaRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Resena'
+          description: ''
+  /api/reseñas/{id}/:
+    get:
+      operationId: reseñas_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este reseña.
+        required: true
+      tags:
+      - Reseñas
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Resena'
+          description: ''
+    put:
+      operationId: reseñas_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este reseña.
+        required: true
+      tags:
+      - Reseñas
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ResenaRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/ResenaRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/ResenaRequest'
+        required: true
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Resena'
+          description: ''
+    patch:
+      operationId: reseñas_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este reseña.
+        required: true
+      tags:
+      - Reseñas
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedResenaRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedResenaRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedResenaRequest'
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Resena'
+          description: ''
+    delete:
+      operationId: reseñas_destroy
+      summary: Eliminar reseña (propia o admin)
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este reseña.
+        required: true
+      tags:
+      - Reseñas
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/usuarios/:
+    get:
+      operationId: usuarios_list
+      summary: Listar usuarios (solo admin)
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Qué campo usar para ordenar los resultados.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: Un número de página dentro del conjunto de resultados paginado.
+        schema:
+          type: integer
+      - in: query
+        name: rol
+        schema:
+          type: string
+          enum:
+          - admin
+          - cliente
+          - vendedor
+        description: |-
+          * `admin` - Administrador
+          * `vendedor` - Vendedor
+          * `cliente` - Cliente
+      - name: search
+        required: false
+        in: query
+        description: Un término de búsqueda.
+        schema:
+          type: string
+      tags:
+      - Usuarios
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedUsuarioPerfilList'
+          description: ''
+  /api/usuarios/{id}/:
+    get:
+      operationId: usuarios_retrieve
+      summary: Perfil público (vendedores)
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: Un valor de entero único que identifique este usuario.
+        required: true
+      tags:
+      - Usuarios
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UsuarioPublico'
+          description: ''
+  /api/usuarios/perfil/:
+    get:
+      operationId: usuarios_perfil_retrieve
+      summary: Ver / actualizar mi perfil
+      tags:
+      - Usuarios
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UsuarioPerfil'
+          description: ''
+    patch:
+      operationId: usuarios_perfil_partial_update
+      summary: Ver / actualizar mi perfil
+      tags:
+      - Usuarios
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedUsuarioPerfilRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedUsuarioPerfilRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedUsuarioPerfilRequest'
+      security:
+      - tokenAuth: []
+      - jwtAuth: []
+      - cookieAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UsuarioPerfil'
+          description: ''
+  /api/webhooks/logistica/:
+    post:
+      operationId: webhooks_logistica_create
+      summary: Webhook de logística (Olva Courier, Shalom)
+      parameters:
+      - in: header
+        name: X-Webhook-Secret
+        schema:
+          type: string
+        required: true
+      tags:
+      - Webhooks
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WebhookLogisticaRequest'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/WebhookLogisticaRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/WebhookLogisticaRequest'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Orden'
+          description: ''
+  /api/webhooks/pagos/:
+    post:
+      operationId: webhooks_pagos_create
+      summary: Webhook de pasarela de pago (Culqi, MercadoPago, Niubiz)
+      parameters:
+      - in: header
+        name: X-Webhook-Secret
+        schema:
+          type: string
+        required: true
+      tags:
+      - Webhooks
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WebhookPagoRequest'
+            examples:
+              PagoAprobado:
+                value:
+                  orden_id: 12
+                  estado: aprobado
+                  referencia: chr_live_123
+                  pasarela: culqi
+                summary: Pago aprobado
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/WebhookPagoRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/WebhookPagoRequest'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Orden'
+          description: ''
+        '403':
+          description: Firma inválida
+components:
+  schemas:
+    ActualizarItemRequest:
+      type: object
+      properties:
+        producto_id:
+          type: integer
+        cantidad:
+          type: integer
+          minimum: 1
+      required:
+      - cantidad
+      - producto_id
+    AgregarItemRequest:
+      type: object
+      properties:
+        producto_id:
+          type: integer
+        cantidad:
+          type: integer
+          minimum: 1
+          default: 1
+      required:
+      - producto_id
+    Carrito:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        usuario:
+          type: string
+          readOnly: true
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/ItemCarrito'
+          readOnly: true
+        cantidad_items:
+          type: integer
+          readOnly: true
+        subtotal:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        cupon:
+          type: string
+          readOnly: true
+        descuento_cupon:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        total_con_descuento:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        impuestos:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        total:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        actualizado:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - actualizado
+      - cantidad_items
+      - cupon
+      - descuento_cupon
+      - id
+      - impuestos
+      - items
+      - subtotal
+      - total
+      - total_con_descuento
+      - usuario
+    Categoria:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        nombre:
+          type: string
+          maxLength: 60
+        slug:
+          type: string
+          maxLength: 50
+          pattern: ^[-a-zA-Z0-9_]+$
+        descripcion:
+          type: string
+        imagen:
+          oneOf:
+          - type: string
+            format: uri
+            maxLength: 200
+          - type: string
+            maxLength: 0
+        total_productos:
+          type: integer
+          readOnly: true
+      required:
+      - id
+      - nombre
+      - slug
+      - total_productos
+    CategoriaRequest:
+      type: object
+      properties:
+        nombre:
+          type: string
+          minLength: 1
+          maxLength: 60
+        slug:
+          type: string
+          minLength: 1
+          maxLength: 50
+          pattern: ^[-a-zA-Z0-9_]+$
+        descripcion:
+          type: string
+        imagen:
+          oneOf:
+          - type: string
+            format: uri
+            maxLength: 200
+          - type: string
+            maxLength: 0
+      required:
+      - nombre
+      - slug
+    CheckoutRequest:
+      type: object
+      properties:
+        direccion_envio:
+          type: string
+          minLength: 1
+          maxLength: 250
+        metodo_pago:
+          $ref: '#/components/schemas/MetodoPagoEnum'
+      required:
+      - direccion_envio
+      - metodo_pago
+    CourierEnum:
+      enum:
+      - olva
+      - shalom
+      type: string
+      description: |-
+        * `olva` - olva
+        * `shalom` - shalom
+    CuponRequest:
+      type: object
+      properties:
+        codigo:
+          type: string
+          minLength: 1
+          maxLength: 20
+      required:
+      - codigo
+    EstadoOrdenEnum:
+      enum:
+      - pendiente
+      - pagada
+      - enviada
+      - entregada
+      - cancelada
+      type: string
+      description: |-
+        * `pendiente` - Pendiente
+        * `pagada` - Pagada
+        * `enviada` - Enviada
+        * `entregada` - Entregada
+        * `cancelada` - Cancelada
+    EventoEnum:
+      enum:
+      - en_transito
+      - entregado
+      type: string
+      description: |-
+        * `en_transito` - en_transito
+        * `entregado` - entregado
+    ImagenProducto:
+      type: object
+      properties:
+        url:
+          type: string
+          format: uri
+          maxLength: 200
+        orden:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+      required:
+      - url
+    ImagenProductoRequest:
+      type: object
+      properties:
+        url:
+          type: string
+          format: uri
+          minLength: 1
+          maxLength: 200
+        orden:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+      required:
+      - url
+    ItemCarrito:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        producto:
+          allOf:
+          - $ref: '#/components/schemas/ProductoMini'
+          readOnly: true
+        cantidad:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 1
+          format: int64
+        subtotal:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+      required:
+      - id
+      - producto
+      - subtotal
+    ItemOrden:
+      type: object
+      description: 'Snapshot del ítem: precio al momento de compra, no el precio actual.'
+      properties:
+        producto:
+          type: integer
+          nullable: true
+        sku:
+          type: string
+          maxLength: 30
+        nombre_producto:
+          type: string
+          maxLength: 150
+        imagen:
+          oneOf:
+          - type: string
+            format: uri
+            maxLength: 200
+          - type: string
+            maxLength: 0
+        precio_unitario:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        cantidad:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        subtotal:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+      required:
+      - cantidad
+      - nombre_producto
+      - precio_unitario
+      - sku
+      - subtotal
+    ItemProductoRequest:
+      type: object
+      properties:
+        producto_id:
+          type: integer
+      required:
+      - producto_id
+    LoginRequest:
+      type: object
+      properties:
+        username:
+          type: string
+          minLength: 1
+        password:
+          type: string
+          writeOnly: true
+          minLength: 1
+      required:
+      - password
+      - username
+    MetodoPagoEnum:
+      enum:
+      - culqi
+      - mercadopago
+      - niubiz
+      - yape
+      - contraentrega
+      type: string
+      description: |-
+        * `culqi` - Tarjeta (Culqi)
+        * `mercadopago` - MercadoPago
+        * `niubiz` - Niubiz
+        * `yape` - Yape / Plin
+        * `contraentrega` - Pago contra entrega
+    Orden:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        url:
+          type: string
+          format: uri
+          readOnly: true
+        usuario:
+          type: string
+          readOnly: true
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/ItemOrden'
+          readOnly: true
+        direccion_envio:
+          type: string
+          maxLength: 250
+        metodo_pago:
+          $ref: '#/components/schemas/MetodoPagoEnum'
+        metodo_pago_display:
+          type: string
+          readOnly: true
+        estado:
+          allOf:
+          - $ref: '#/components/schemas/EstadoOrdenEnum'
+          readOnly: true
+        estado_display:
+          type: string
+          readOnly: true
+        subtotal:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        descuento:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        impuestos:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        total:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        cupon:
+          type: string
+          readOnly: true
+        numero_seguimiento:
+          type: string
+          readOnly: true
+        tiempo_estimado_entrega:
+          allOf:
+          - $ref: '#/components/schemas/TiempoEntrega'
+          readOnly: true
+        fecha_creacion:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - cupon
+      - descuento
+      - direccion_envio
+      - estado
+      - estado_display
+      - fecha_creacion
+      - id
+      - impuestos
+      - items
+      - metodo_pago
+      - metodo_pago_display
+      - numero_seguimiento
+      - subtotal
+      - tiempo_estimado_entrega
+      - total
+      - url
+      - usuario
+    OrdenEstado:
+      type: object
+      description: PATCH /api/ordenes/{id}/ - valida el flujo de estados.
+      properties:
+        estado:
+          $ref: '#/components/schemas/EstadoOrdenEnum'
+        numero_seguimiento:
+          type: string
+          readOnly: true
+      required:
+      - numero_seguimiento
+    PaginatedOrdenList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?offset=400&limit=100
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?offset=200&limit=100
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Orden'
+    PaginatedProductoList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Producto'
+    PaginatedResenaList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Resena'
+    PaginatedUsuarioPerfilList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/UsuarioPerfil'
+    PasarelaEnum:
+      enum:
+      - culqi
+      - mercadopago
+      - niubiz
+      type: string
+      description: |-
+        * `culqi` - culqi
+        * `mercadopago` - mercadopago
+        * `niubiz` - niubiz
+    PatchedCategoriaRequest:
+      type: object
+      properties:
+        nombre:
+          type: string
+          minLength: 1
+          maxLength: 60
+        slug:
+          type: string
+          minLength: 1
+          maxLength: 50
+          pattern: ^[-a-zA-Z0-9_]+$
+        descripcion:
+          type: string
+        imagen:
+          oneOf:
+          - type: string
+            format: uri
+            maxLength: 200
+          - type: string
+            maxLength: 0
+    PatchedOrdenEstadoRequest:
+      type: object
+      description: PATCH /api/ordenes/{id}/ - valida el flujo de estados.
+      properties:
+        estado:
+          $ref: '#/components/schemas/EstadoOrdenEnum'
+    PatchedProductoRequest:
+      type: object
+      properties:
+        sku:
+          type: string
+          minLength: 1
+          maxLength: 30
+        nombre:
+          type: string
+          minLength: 1
+          maxLength: 150
+        descripcion:
+          type: string
+          minLength: 1
+        marca:
+          type: string
+          minLength: 1
+          maxLength: 60
+        categoria_id:
+          type: integer
+          writeOnly: true
+        precio:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        descuento:
+          type: integer
+          maximum: 90
+          minimum: 0
+          description: Porcentaje de descuento (0-90)
+        stock:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        imagenes_urls:
+          type: array
+          items:
+            type: string
+            format: uri
+            minLength: 1
+          writeOnly: true
+          maxItems: 8
+        especificaciones: {}
+    PatchedResenaRequest:
+      type: object
+      properties:
+        producto:
+          type: integer
+        calificacion:
+          type: integer
+          maximum: 5
+          minimum: 1
+        titulo:
+          type: string
+          minLength: 1
+          maxLength: 100
+        comentario:
+          type: string
+          minLength: 1
+    PatchedUsuarioPerfilRequest:
+      type: object
+      properties:
+        email:
+          title: Dirección de correo electrónico
+          oneOf:
+          - type: string
+            format: email
+            maxLength: 254
+          - type: string
+            maxLength: 0
+        first_name:
+          type: string
+          title: Nombre
+          maxLength: 150
+        last_name:
+          type: string
+          title: Apellidos
+          maxLength: 150
+        telefono:
+          type: string
+          maxLength: 15
+        direccion:
+          type: string
+          maxLength: 200
+        distrito:
+          type: string
+          maxLength: 80
+        nombre_tienda:
+          type: string
+          description: Solo vendedores
+          maxLength: 100
+    Producto:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        url:
+          type: string
+          format: uri
+          readOnly: true
+        sku:
+          type: string
+          maxLength: 30
+        nombre:
+          type: string
+          maxLength: 150
+        descripcion:
+          type: string
+        marca:
+          type: string
+          maxLength: 60
+        categoria:
+          allOf:
+          - $ref: '#/components/schemas/Categoria'
+          readOnly: true
+        precio:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        descuento:
+          type: integer
+          maximum: 90
+          minimum: 0
+          description: Porcentaje de descuento (0-90)
+        precio_con_descuento:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+          readOnly: true
+        stock:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        disponible:
+          type: boolean
+          readOnly: true
+        imagenes:
+          type: array
+          items:
+            $ref: '#/components/schemas/ImagenProducto'
+          readOnly: true
+        especificaciones: {}
+        rating_promedio:
+          type: number
+          format: double
+          nullable: true
+          readOnly: true
+        total_resenas:
+          type: integer
+          readOnly: true
+        vendedor:
+          type: string
+          format: uri
+          readOnly: true
+        tienda:
+          type: string
+          readOnly: true
+        resenas_url:
+          type: string
+          format: uri
+          readOnly: true
+        fecha_creacion:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - categoria
+      - descripcion
+      - disponible
+      - fecha_creacion
+      - id
+      - imagenes
+      - marca
+      - nombre
+      - precio
+      - precio_con_descuento
+      - rating_promedio
+      - resenas_url
+      - sku
+      - tienda
+      - total_resenas
+      - url
+      - vendedor
+    ProductoDetalle:
+      type: object
+      description: 'Detalle: añade enlaces (HyperlinkedRelatedField) a cada reseña.'
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        url:
+          type: string
+          format: uri
+          readOnly: true
+        sku:
+          type: string
+          maxLength: 30
+        nombre:
+          type: string
+          maxLength: 150
+        descripcion:
+          type: string
+        marca:
+          type: string
+          maxLength: 60
+        categoria:
+          allOf:
+          - $ref: '#/components/schemas/Categoria'
+          readOnly: true
+        precio:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        descuento:
+          type: integer
+          maximum: 90
+          minimum: 0
+          description: Porcentaje de descuento (0-90)
+        precio_con_descuento:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+          readOnly: true
+        stock:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        disponible:
+          type: boolean
+          readOnly: true
+        imagenes:
+          type: array
+          items:
+            $ref: '#/components/schemas/ImagenProducto'
+          readOnly: true
+        especificaciones: {}
+        rating_promedio:
+          type: number
+          format: double
+          nullable: true
+          readOnly: true
+        total_resenas:
+          type: integer
+          readOnly: true
+        vendedor:
+          type: string
+          format: uri
+          readOnly: true
+        tienda:
+          type: string
+          readOnly: true
+        resenas_url:
+          type: string
+          format: uri
+          readOnly: true
+        fecha_creacion:
+          type: string
+          format: date-time
+          readOnly: true
+        resenas:
+          type: array
+          items:
+            type: string
+            format: uri
+          readOnly: true
+      required:
+      - categoria
+      - descripcion
+      - disponible
+      - fecha_creacion
+      - id
+      - imagenes
+      - marca
+      - nombre
+      - precio
+      - precio_con_descuento
+      - rating_promedio
+      - resenas
+      - resenas_url
+      - sku
+      - tienda
+      - total_resenas
+      - url
+      - vendedor
+    ProductoMini:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        url:
+          type: string
+          format: uri
+          readOnly: true
+        sku:
+          type: string
+          maxLength: 30
+        nombre:
+          type: string
+          maxLength: 150
+        marca:
+          type: string
+          maxLength: 60
+        imagen:
+          type: string
+          nullable: true
+          readOnly: true
+        precio:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        precio_con_descuento:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+          readOnly: true
+        stock:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+      required:
+      - id
+      - imagen
+      - marca
+      - nombre
+      - precio
+      - precio_con_descuento
+      - sku
+      - url
+    ProductoRequest:
+      type: object
+      properties:
+        sku:
+          type: string
+          minLength: 1
+          maxLength: 30
+        nombre:
+          type: string
+          minLength: 1
+          maxLength: 150
+        descripcion:
+          type: string
+          minLength: 1
+        marca:
+          type: string
+          minLength: 1
+          maxLength: 60
+        categoria_id:
+          type: integer
+          writeOnly: true
+        precio:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        descuento:
+          type: integer
+          maximum: 90
+          minimum: 0
+          description: Porcentaje de descuento (0-90)
+        stock:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        imagenes_urls:
+          type: array
+          items:
+            type: string
+            format: uri
+            minLength: 1
+          writeOnly: true
+          maxItems: 8
+        especificaciones: {}
+      required:
+      - categoria_id
+      - descripcion
+      - marca
+      - nombre
+      - precio
+      - sku
+    RegistroRequest:
+      type: object
+      properties:
+        username:
+          type: string
+          minLength: 1
+          title: Nombre de usuario
+          description: 'Requerido. 150 carácteres como máximo. Únicamente letras,
+            dígitos y @/./+/-/_ '
+          pattern: ^[\w.@+-]+$
+          maxLength: 150
+        email:
+          title: Dirección de correo electrónico
+          oneOf:
+          - type: string
+            format: email
+            maxLength: 254
+          - type: string
+            maxLength: 0
+        password:
+          type: string
+          writeOnly: true
+          minLength: 1
+        first_name:
+          type: string
+          title: Nombre
+          maxLength: 150
+        last_name:
+          type: string
+          title: Apellidos
+          maxLength: 150
+        telefono:
+          type: string
+          maxLength: 15
+      required:
+      - email
+      - password
+      - username
+    Resena:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        url:
+          type: string
+          format: uri
+          readOnly: true
+        usuario:
+          type: string
+          readOnly: true
+        producto:
+          type: integer
+        producto_nombre:
+          type: string
+          readOnly: true
+        calificacion:
+          type: integer
+          maximum: 5
+          minimum: 1
+        titulo:
+          type: string
+          maxLength: 100
+        comentario:
+          type: string
+        es_compra_verificada:
+          type: boolean
+          readOnly: true
+        fecha_creacion:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - calificacion
+      - comentario
+      - es_compra_verificada
+      - fecha_creacion
+      - id
+      - producto
+      - producto_nombre
+      - titulo
+      - url
+      - usuario
+    ResenaRequest:
+      type: object
+      properties:
+        producto:
+          type: integer
+        calificacion:
+          type: integer
+          maximum: 5
+          minimum: 1
+        titulo:
+          type: string
+          minLength: 1
+          maxLength: 100
+        comentario:
+          type: string
+          minLength: 1
+      required:
+      - calificacion
+      - comentario
+      - producto
+      - titulo
+    RolUsuarioEnum:
+      enum:
+      - admin
+      - vendedor
+      - cliente
+      type: string
+      description: |-
+        * `admin` - Administrador
+        * `vendedor` - Vendedor
+        * `cliente` - Cliente
+    TiempoEntrega:
+      type: object
+      properties:
+        desde:
+          type: string
+          format: date
+        hasta:
+          type: string
+          format: date
+      required:
+      - desde
+      - hasta
+    TokenObtainPair:
+      type: object
+      properties:
+        access:
+          type: string
+          readOnly: true
+        refresh:
+          type: string
+          readOnly: true
+      required:
+      - access
+      - refresh
+    TokenObtainPairRequest:
+      type: object
+      properties:
+        username:
+          type: string
+          writeOnly: true
+          minLength: 1
+        password:
+          type: string
+          writeOnly: true
+          minLength: 1
+      required:
+      - password
+      - username
+    TokenRefresh:
+      type: object
+      properties:
+        access:
+          type: string
+          readOnly: true
+      required:
+      - access
+    TokenRefreshRequest:
+      type: object
+      properties:
+        refresh:
+          type: string
+          writeOnly: true
+          minLength: 1
+      required:
+      - refresh
+    UsuarioPerfil:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+          title: Nombre de usuario
+          description: 'Requerido. 150 carácteres como máximo. Únicamente letras,
+            dígitos y @/./+/-/_ '
+        email:
+          title: Dirección de correo electrónico
+          oneOf:
+          - type: string
+            format: email
+            maxLength: 254
+          - type: string
+            maxLength: 0
+        first_name:
+          type: string
+          title: Nombre
+          maxLength: 150
+        last_name:
+          type: string
+          title: Apellidos
+          maxLength: 150
+        telefono:
+          type: string
+          maxLength: 15
+        direccion:
+          type: string
+          maxLength: 200
+        distrito:
+          type: string
+          maxLength: 80
+        rol:
+          allOf:
+          - $ref: '#/components/schemas/RolUsuarioEnum'
+          readOnly: true
+        rol_display:
+          type: string
+          readOnly: true
+        nombre_tienda:
+          type: string
+          description: Solo vendedores
+          maxLength: 100
+        puntos:
+          type: integer
+          readOnly: true
+          description: Programa de fidelidad
+        date_joined:
+          type: string
+          format: date-time
+          readOnly: true
+          title: Fecha de alta
+      required:
+      - date_joined
+      - id
+      - puntos
+      - rol
+      - rol_display
+      - username
+    UsuarioPublico:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        url:
+          type: string
+          format: uri
+          readOnly: true
+        nombre:
+          type: string
+          readOnly: true
+        rol:
+          $ref: '#/components/schemas/RolUsuarioEnum'
+        nombre_tienda:
+          type: string
+          description: Solo vendedores
+          maxLength: 100
+      required:
+      - id
+      - nombre
+      - url
+    WebhookLogisticaRequest:
+      type: object
+      properties:
+        orden_id:
+          type: integer
+        evento:
+          $ref: '#/components/schemas/EventoEnum'
+        courier:
+          $ref: '#/components/schemas/CourierEnum'
+      required:
+      - evento
+      - orden_id
+    WebhookPagoEstadoEnum:
+      enum:
+      - aprobado
+      - rechazado
+      type: string
+      description: |-
+        * `aprobado` - aprobado
+        * `rechazado` - rechazado
+    WebhookPagoRequest:
+      type: object
+      properties:
+        orden_id:
+          type: integer
+        estado:
+          $ref: '#/components/schemas/WebhookPagoEstadoEnum'
+        referencia:
+          type: string
+          minLength: 1
+          maxLength: 60
+        pasarela:
+          $ref: '#/components/schemas/PasarelaEnum'
+      required:
+      - estado
+      - orden_id
+  securitySchemes:
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: sessionid
+    jwtAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    tokenAuth:
+      type: apiKey
+      in: header
+      name: Authorization
+      description: Token-based authentication with required prefix "Token"
+tags:
+- name: Productos
+  description: Catálogo de productos (RF1)
+- name: Categorías
+  description: Categorías del catálogo
+- name: Carrito
+  description: Carrito de compras (RF2)
+- name: Órdenes
+  description: Órdenes de compra y flujo de estados (RF3)
+- name: Reseñas
+  description: Reseñas y calificaciones (RF4)
+- name: Autenticación
+  description: Token, JWT y registro (RF5)
+- name: Usuarios
+  description: Perfil, vendedores y administración
+- name: Webhooks
+  description: Integraciones de pasarelas de pago y logística

@@ -1,0 +1,159 @@
+{% load static %}<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca Central UNCP · Catálogo en línea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'biblioteca/styles.css' %}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="contenedor topbar__in">
+      <a class="marca" href="#catalogo">
+        <svg viewBox="0 0 48 48" class="marca__logo" aria-hidden="true">
+          <rect width="48" height="48" rx="12" fill="#0f3b2e"/>
+          <path d="M10 14c5-2 10-2 14 1v21c-4-3-9-3-14-1z" fill="#f7f3ea"/>
+          <path d="M38 14c-5-2-10-2-14 1v21c4-3 9-3 14-1z" fill="#c8a24a"/>
+        </svg>
+        <span><strong>Biblioteca Central</strong><small>Universidad Nacional del Centro del Perú</small></span>
+      </a>
+      <nav class="nav">
+        <a href="#catalogo" class="nav__link activo" data-vista="catalogo">Catálogo</a>
+        <a href="#mis-prestamos" class="nav__link oculto" data-vista="mis-prestamos" id="nav-mis">Mis préstamos</a>
+        <a href="#gestion" class="nav__link oculto" data-vista="gestion" id="nav-gestion">Gestión</a>
+        <a href="/api/docs/" class="nav__link" target="_blank">API Docs</a>
+      </nav>
+      <div id="zona-usuario">
+        <button class="btn btn--oro" id="btn-login">Iniciar sesión</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== CATÁLOGO ===================== -->
+  <main id="vista-catalogo" class="vista">
+    <section class="hero">
+      <div class="contenedor hero__in">
+        <div class="hero__texto">
+          <span class="eyebrow">Catálogo en línea · API REST v1</span>
+          <h1>Encuentra tu próximo libro en la <em>Biblioteca Central</em></h1>
+          <p>Consulta disponibilidad en tiempo real, ubica el estante exacto y gestiona tus préstamos desde cualquier dispositivo.</p>
+          <form class="buscador" id="form-busqueda">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="busqueda" type="search" placeholder="Busca por título, autor o ISBN… ej. algoritmos" autocomplete="off">
+            <button class="btn btn--verde" type="submit">Buscar</button>
+          </form>
+          <div class="hero__stats" id="stats">
+            <div><strong data-stat="total_libros">—</strong><span>títulos</span></div>
+            <div><strong data-stat="ejemplares">—</strong><span>ejemplares</span></div>
+            <div><strong data-stat="autores">—</strong><span>autores</span></div>
+            <div><strong data-stat="prestamos_activos">—</strong><span>en préstamo</span></div>
+          </div>
+        </div>
+        <div class="hero__portadas" id="hero-portadas" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="contenedor catalogo" id="catalogo-libros">
+      <div class="chips" id="chips-categorias"></div>
+
+      <div class="barra">
+        <p class="barra__info" id="info-resultados">Cargando catálogo…</p>
+        <div class="barra__controles">
+          <label class="switch"><input type="checkbox" id="f-disponible"><span></span>Solo disponibles</label>
+          <select id="f-anio" aria-label="Año de publicación">
+            <option value="">Cualquier año</option>
+            <option value="2020">Desde 2020</option>
+            <option value="2010">Desde 2010</option>
+            <option value="2000">Desde 2000</option>
+            <option value="1950">Desde 1950</option>
+          </select>
+          <select id="f-orden" aria-label="Ordenar">
+            <option value="título">Título A–Z</option>
+            <option value="-año">Más recientes</option>
+            <option value="año">Más antiguos</option>
+            <option value="-stock">Mayor stock</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid" id="grid-libros"></div>
+      <nav class="paginacion" id="paginacion"></nav>
+    </section>
+  </main>
+
+  <!-- ===================== MIS PRÉSTAMOS ===================== -->
+  <main id="vista-mis-prestamos" class="vista oculto">
+    <section class="contenedor seccion">
+      <div class="perfil" id="perfil"></div>
+      <h2 class="titulo-seccion">Mis préstamos</h2>
+      <div class="lista-prestamos" id="lista-mis-prestamos"></div>
+    </section>
+  </main>
+
+  <!-- ===================== GESTIÓN (bibliotecario / admin) ===================== -->
+  <main id="vista-gestion" class="vista oculto">
+    <section class="contenedor seccion">
+      <div class="gestion__cab">
+        <div>
+          <span class="eyebrow eyebrow--oscuro">Panel del personal</span>
+          <h2 class="titulo-seccion">Gestión de préstamos</h2>
+        </div>
+        <div class="tabs" id="tabs-gestion">
+          <button class="tab activo" data-tab="activo">Activos</button>
+          <button class="tab" data-tab="vencidos">Vencidos</button>
+          <button class="tab" data-tab="devuelto">Devueltos</button>
+        </div>
+      </div>
+      <div class="tabla-envoltura">
+        <table class="tabla">
+          <thead><tr><th>Libro</th><th>Usuario</th><th>Préstamo</th><th>Devolución</th><th>Estado</th><th>Días</th><th>Multa</th><th></th></tr></thead>
+          <tbody id="tabla-prestamos"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__in">
+      <div>
+        <strong>Biblioteca Central UNCP</strong>
+        <p>Av. Mariscal Castilla 3909, El Tambo – Huancayo · Lunes a sábado 7:00 – 21:00</p>
+      </div>
+      <div class="pie__links">
+        <a href="/api/" target="_blank">API REST</a>
+        <a href="/api/docs/" target="_blank">Swagger UI</a>
+        <a href="/api/redoc/" target="_blank">ReDoc</a>
+        <a href="/admin/" target="_blank">Admin</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODALES ===================== -->
+  <dialog id="modal-libro" class="modal modal--ancho"><div id="detalle-libro"></div></dialog>
+
+  <dialog id="modal-login" class="modal">
+    <form method="dialog" class="login" id="form-login">
+      <button class="modal__cerrar" value="cancel" formnovalidate aria-label="Cerrar">×</button>
+      <h3>Iniciar sesión</h3>
+      <p class="muted">Autenticación por <strong>Token</strong> contra <code>POST /api/auth/token/</code></p>
+      <label>Usuario<input name="username" required autocomplete="username"></label>
+      <label>Contraseña<input name="password" type="password" required autocomplete="current-password"></label>
+      <p class="error" id="login-error"></p>
+      <button class="btn btn--verde btn--bloque" type="submit" value="ok">Ingresar</button>
+      <div class="demo">
+        <span>Cuentas de prueba:</span>
+        <button type="button" data-demo="estudiante1">Estudiante</button>
+        <button type="button" data-demo="docente1">Docente</button>
+        <button type="button" data-demo="bibliotecario1">Bibliotecario</button>
+        <button type="button" data-demo="admin">Admin</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toasts" class="toasts"></div>
+  <script src="{% static 'biblioteca/app.js' %}"></script>
+</body>
+</html>

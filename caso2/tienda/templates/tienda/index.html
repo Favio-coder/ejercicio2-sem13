@@ -1,0 +1,185 @@
+{% load static %}<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TecnoMarket Perú · Tecnología original con garantía</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'tienda/styles.css' %}">
+</head>
+<body>
+  <div class="anuncio">⚡ Envío a todo el Perú con Olva Courier y Shalom · Usa el cupón <b>CYBERWOW</b> y obtén 15% de descuento</div>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__in">
+      <a href="#tienda" class="logo" data-vista="tienda">
+        <span class="logo__icono"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+        Tecno<b>Market</b>
+      </a>
+      <form class="buscar" id="form-buscar">
+        <input id="buscar" type="search" placeholder="Buscar laptops, celulares, audífonos… ej. gaming laptop" autocomplete="off">
+        <button aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      </form>
+      <nav class="acciones-cab">
+        <a href="#ordenes" class="accion oculto" id="nav-ordenes" data-vista="ordenes">
+          <svg viewBox="0 0 24 24"><path d="M6 2h12l2 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7z"/><path d="M4 7h16M9 11h6"/></svg><span>Mis órdenes</span></a>
+        <a href="#panel" class="accion oculto" id="nav-panel" data-vista="panel">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Panel</span></a>
+        <div id="zona-cuenta"></div>
+        <button class="carrito-btn" id="btn-carrito" aria-label="Carrito">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/></svg>
+          <span class="carrito-btn__badge" id="badge-carrito">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================= TIENDA ========================= -->
+  <main id="vista-tienda" class="vista">
+    <section class="hero">
+      <div class="contenedor hero__in">
+        <div class="hero__txt">
+          <span class="pildora">Nuevo · Marketplace con vendedores verificados</span>
+          <h1>Tecnología <span class="degradado">original</span> con garantía y envío a todo el Perú</h1>
+          <p>Laptops, smartphones, tablets y accesorios de las mejores marcas. Paga con tarjeta, Yape o MercadoPago y acumula puntos en cada compra.</p>
+          <div class="hero__cta">
+            <a href="#catalogo" class="btn btn--primario">Ver catálogo</a>
+            <a href="/api/docs/" target="_blank" class="btn btn--vidrio">Explorar la API</a>
+          </div>
+          <ul class="hero__beneficios">
+            <li><b>105+</b> productos</li><li><b>4</b> tiendas oficiales</li><li><b>12</b> meses de garantía</li>
+          </ul>
+        </div>
+        <div class="hero__destacado" id="hero-destacado"></div>
+      </div>
+    </section>
+
+    <section class="contenedor">
+      <div class="categorias" id="categorias"></div>
+    </section>
+
+    <section class="contenedor tienda" id="catalogo">
+      <aside class="filtros">
+        <div class="filtros__bloque">
+          <h4>Categoría</h4>
+          <div id="f-categorias" class="lista-radio"></div>
+        </div>
+        <div class="filtros__bloque">
+          <h4>Marca</h4>
+          <div id="f-marcas" class="marcas"></div>
+        </div>
+        <div class="filtros__bloque">
+          <h4>Precio (S/)</h4>
+          <div class="rango">
+            <input type="number" id="f-min" placeholder="Mín" min="0">
+            <span>—</span>
+            <input type="number" id="f-max" placeholder="Máx" min="0">
+          </div>
+          <div class="rapidos">
+            <button data-rango="0-500">Hasta 500</button>
+            <button data-rango="500-2000">500 – 2000</button>
+            <button data-rango="2000-">+2000</button>
+          </div>
+        </div>
+        <div class="filtros__bloque">
+          <label class="check"><input type="checkbox" id="f-disponible"> Solo con stock</label>
+          <label class="check"><input type="checkbox" id="f-oferta"> Solo ofertas</label>
+        </div>
+        <button class="btn btn--linea btn--bloque" id="limpiar">Limpiar filtros</button>
+      </aside>
+
+      <div class="resultados">
+        <div class="resultados__cab">
+          <div>
+            <h2 id="titulo-resultados">Todos los productos</h2>
+            <p class="muted" id="info-resultados">Cargando…</p>
+          </div>
+          <select id="f-orden" aria-label="Ordenar">
+            <option value="-fecha_creacion">Más recientes</option>
+            <option value="precio">Menor precio</option>
+            <option value="-precio">Mayor precio</option>
+            <option value="-rating_promedio">Mejor calificados</option>
+            <option value="-descuento">Mayor descuento</option>
+          </select>
+        </div>
+        <div class="grid" id="grid"></div>
+        <nav class="paginacion" id="paginacion"></nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================= MIS ÓRDENES ========================= -->
+  <main id="vista-ordenes" class="vista oculto">
+    <section class="contenedor seccion">
+      <div class="perfil" id="perfil"></div>
+      <h2>Mis órdenes</h2>
+      <div id="lista-ordenes" class="ordenes"></div>
+    </section>
+  </main>
+
+  <!-- ========================= PANEL ADMIN / VENDEDOR ========================= -->
+  <main id="vista-panel" class="vista oculto">
+    <section class="contenedor seccion">
+      <div class="kpis" id="kpis"></div>
+      <h2>Gestión de órdenes</h2>
+      <p class="muted">Actualiza el estado de las órdenes (PATCH <code>/api/ordenes/{id}/</code>). Al pasar a <b>enviada</b> se genera el número de seguimiento.</p>
+      <div class="tabla-env">
+        <table class="tabla">
+          <thead><tr><th>#</th><th>Cliente</th><th>Productos</th><th>Pago</th><th>Total</th><th>Seguimiento</th><th>Estado</th></tr></thead>
+          <tbody id="tabla-ordenes"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__in">
+      <div>
+        <div class="logo logo--claro"><span class="logo__icono"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>Tecno<b>Market</b></div>
+        <p>Startup limeña de tecnología · RUC 20612345678 · Lima, Perú</p>
+      </div>
+      <div class="pie__pagos"><span>Culqi</span><span>MercadoPago</span><span>Niubiz</span><span>Yape</span></div>
+      <div class="pie__links"><a href="/api/" target="_blank">API</a><a href="/api/docs/" target="_blank">Swagger</a><a href="/api/redoc/" target="_blank">ReDoc</a><a href="/admin/" target="_blank">Admin</a></div>
+    </div>
+  </footer>
+
+  <!-- ========================= CARRITO (drawer) ========================= -->
+  <div class="velo oculto" id="velo"></div>
+  <aside class="drawer" id="drawer" aria-label="Carrito de compras">
+    <div class="drawer__cab">
+      <h3>Tu carrito <span id="carrito-cant" class="muted"></span></h3>
+      <button class="x" id="cerrar-drawer" aria-label="Cerrar">×</button>
+    </div>
+    <div class="drawer__cuerpo" id="carrito-items"></div>
+    <div class="drawer__pie" id="carrito-pie"></div>
+  </aside>
+
+  <!-- ========================= MODALES ========================= -->
+  <dialog class="modal modal--xl" id="modal-producto"><div id="detalle"></div></dialog>
+
+  <dialog class="modal" id="modal-login">
+    <form method="dialog" class="form-login" id="form-login">
+      <button class="x" value="cancel" formnovalidate aria-label="Cerrar">×</button>
+      <span class="logo__icono logo__icono--grande"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+      <h3>Bienvenido a TecnoMarket</h3>
+      <p class="muted">Token DRF vía <code>POST /api/auth/token/</code></p>
+      <label>Usuario<input name="username" required autocomplete="username"></label>
+      <label>Contraseña<input type="password" name="password" required autocomplete="current-password"></label>
+      <p class="error" id="login-error"></p>
+      <button class="btn btn--primario btn--bloque" value="ok">Ingresar</button>
+      <div class="demo"><span>Demo:</span>
+        <button type="button" data-demo="cliente1">Cliente</button>
+        <button type="button" data-demo="istore">Vendedor</button>
+        <button type="button" data-demo="admin">Admin</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="modal-exito"><div id="exito"></div></dialog>
+
+  <div class="toasts" id="toasts"></div>
+  <script src="{% static 'tienda/app.js' %}"></script>
+</body>
+</html>

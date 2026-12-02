@@ -1,0 +1,2100 @@
+[
+ {
+  "base": "Apple MacBook Pro 14 Inch Space Grey",
+  "nombre": "MacBook Pro 14\" Gris Espacial 8GB / 256GB SSD",
+  "variante": "8GB / 256GB SSD",
+  "descripcion": "Laptop profesional con chip Apple M1 Pro, pantalla Liquid Retina XDR y hasta 17 horas de batería. Ideal para desarrollo, diseño y edición de video.",
+  "marca": "Apple",
+  "categoria": "laptops",
+  "precio_pen": 7500,
+  "descuento_ref": 5,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Apple M1 Pro 8 núcleos",
+   "pantalla": "14.2\" Liquid Retina XDR 3024x1964",
+   "sistema_operativo": "macOS",
+   "bateria": "Hasta 17 h",
+   "peso": "1.6 kg"
+  }
+ },
+ {
+  "base": "Apple MacBook Pro 14 Inch Space Grey",
+  "nombre": "MacBook Pro 14\" Gris Espacial 16GB / 512GB SSD",
+  "variante": "16GB / 512GB SSD",
+  "descripcion": "Laptop profesional con chip Apple M1 Pro, pantalla Liquid Retina XDR y hasta 17 horas de batería. Ideal para desarrollo, diseño y edición de video.",
+  "marca": "Apple",
+  "categoria": "laptops",
+  "precio_pen": 8850,
+  "descuento_ref": 5,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Apple M1 Pro 8 núcleos",
+   "pantalla": "14.2\" Liquid Retina XDR 3024x1964",
+   "sistema_operativo": "macOS",
+   "bateria": "Hasta 17 h",
+   "peso": "1.6 kg"
+  }
+ },
+ {
+  "base": "Apple MacBook Pro 14 Inch Space Grey",
+  "nombre": "MacBook Pro 14\" Gris Espacial 16GB / 1TB SSD",
+  "variante": "16GB / 1TB SSD",
+  "descripcion": "Laptop profesional con chip Apple M1 Pro, pantalla Liquid Retina XDR y hasta 17 horas de batería. Ideal para desarrollo, diseño y edición de video.",
+  "marca": "Apple",
+  "categoria": "laptops",
+  "precio_pen": 9900,
+  "descuento_ref": 5,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Apple M1 Pro 8 núcleos",
+   "pantalla": "14.2\" Liquid Retina XDR 3024x1964",
+   "sistema_operativo": "macOS",
+   "bateria": "Hasta 17 h",
+   "peso": "1.6 kg"
+  }
+ },
+ {
+  "base": "Apple MacBook Pro 14 Inch Space Grey",
+  "nombre": "MacBook Pro 14\" Gris Espacial 32GB / 1TB SSD",
+  "variante": "32GB / 1TB SSD",
+  "descripcion": "Laptop profesional con chip Apple M1 Pro, pantalla Liquid Retina XDR y hasta 17 horas de batería. Ideal para desarrollo, diseño y edición de video.",
+  "marca": "Apple",
+  "categoria": "laptops",
+  "precio_pen": 11625,
+  "descuento_ref": 5,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Apple M1 Pro 8 núcleos",
+   "pantalla": "14.2\" Liquid Retina XDR 3024x1964",
+   "sistema_operativo": "macOS",
+   "bateria": "Hasta 17 h",
+   "peso": "1.6 kg"
+  }
+ },
+ {
+  "base": "Asus Zenbook Pro Dual Screen Laptop",
+  "nombre": "ASUS ZenBook Pro Duo Doble Pantalla 8GB / 256GB SSD",
+  "variante": "8GB / 256GB SSD",
+  "descripcion": "Laptop creativa con ScreenPad Plus secundaria de 14\", procesador Intel Core i9 y gráficos NVIDIA RTX para gaming y edición.",
+  "marca": "Asus",
+  "categoria": "laptops",
+  "precio_pen": 6750,
+  "descuento_ref": 11,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i9-10980HK",
+   "grafica": "NVIDIA GeForce RTX 3070 8GB",
+   "pantalla": "15.6\" OLED 4K + ScreenPad Plus 14\"",
+   "sistema_operativo": "Windows 11 Pro",
+   "peso": "2.3 kg"
+  }
+ },
+ {
+  "base": "Asus Zenbook Pro Dual Screen Laptop",
+  "nombre": "ASUS ZenBook Pro Duo Doble Pantalla 16GB / 512GB SSD",
+  "variante": "16GB / 512GB SSD",
+  "descripcion": "Laptop creativa con ScreenPad Plus secundaria de 14\", procesador Intel Core i9 y gráficos NVIDIA RTX para gaming y edición.",
+  "marca": "Asus",
+  "categoria": "laptops",
+  "precio_pen": 7965,
+  "descuento_ref": 11,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i9-10980HK",
+   "grafica": "NVIDIA GeForce RTX 3070 8GB",
+   "pantalla": "15.6\" OLED 4K + ScreenPad Plus 14\"",
+   "sistema_operativo": "Windows 11 Pro",
+   "peso": "2.3 kg"
+  }
+ },
+ {
+  "base": "Asus Zenbook Pro Dual Screen Laptop",
+  "nombre": "ASUS ZenBook Pro Duo Doble Pantalla 16GB / 1TB SSD",
+  "variante": "16GB / 1TB SSD",
+  "descripcion": "Laptop creativa con ScreenPad Plus secundaria de 14\", procesador Intel Core i9 y gráficos NVIDIA RTX para gaming y edición.",
+  "marca": "Asus",
+  "categoria": "laptops",
+  "precio_pen": 8910,
+  "descuento_ref": 11,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i9-10980HK",
+   "grafica": "NVIDIA GeForce RTX 3070 8GB",
+   "pantalla": "15.6\" OLED 4K + ScreenPad Plus 14\"",
+   "sistema_operativo": "Windows 11 Pro",
+   "peso": "2.3 kg"
+  }
+ },
+ {
+  "base": "Asus Zenbook Pro Dual Screen Laptop",
+  "nombre": "ASUS ZenBook Pro Duo Doble Pantalla 32GB / 1TB SSD",
+  "variante": "32GB / 1TB SSD",
+  "descripcion": "Laptop creativa con ScreenPad Plus secundaria de 14\", procesador Intel Core i9 y gráficos NVIDIA RTX para gaming y edición.",
+  "marca": "Asus",
+  "categoria": "laptops",
+  "precio_pen": 10462,
+  "descuento_ref": 11,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i9-10980HK",
+   "grafica": "NVIDIA GeForce RTX 3070 8GB",
+   "pantalla": "15.6\" OLED 4K + ScreenPad Plus 14\"",
+   "sistema_operativo": "Windows 11 Pro",
+   "peso": "2.3 kg"
+  }
+ },
+ {
+  "base": "Huawei Matebook X Pro",
+  "nombre": "Huawei MateBook X Pro 8GB / 256GB SSD",
+  "variante": "8GB / 256GB SSD",
+  "descripcion": "Ultrabook de aluminio con pantalla táctil FullView 3K, cámara oculta en el teclado y carga rápida USB-C.",
+  "marca": "Huawei",
+  "categoria": "laptops",
+  "precio_pen": 5250,
+  "descuento_ref": 9,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-1165G7",
+   "pantalla": "13.9\" 3K táctil",
+   "sistema_operativo": "Windows 11 Home",
+   "bateria": "56 Wh",
+   "peso": "1.33 kg"
+  }
+ },
+ {
+  "base": "Huawei Matebook X Pro",
+  "nombre": "Huawei MateBook X Pro 16GB / 512GB SSD",
+  "variante": "16GB / 512GB SSD",
+  "descripcion": "Ultrabook de aluminio con pantalla táctil FullView 3K, cámara oculta en el teclado y carga rápida USB-C.",
+  "marca": "Huawei",
+  "categoria": "laptops",
+  "precio_pen": 6195,
+  "descuento_ref": 9,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-1165G7",
+   "pantalla": "13.9\" 3K táctil",
+   "sistema_operativo": "Windows 11 Home",
+   "bateria": "56 Wh",
+   "peso": "1.33 kg"
+  }
+ },
+ {
+  "base": "Huawei Matebook X Pro",
+  "nombre": "Huawei MateBook X Pro 16GB / 1TB SSD",
+  "variante": "16GB / 1TB SSD",
+  "descripcion": "Ultrabook de aluminio con pantalla táctil FullView 3K, cámara oculta en el teclado y carga rápida USB-C.",
+  "marca": "Huawei",
+  "categoria": "laptops",
+  "precio_pen": 6930,
+  "descuento_ref": 9,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-1165G7",
+   "pantalla": "13.9\" 3K táctil",
+   "sistema_operativo": "Windows 11 Home",
+   "bateria": "56 Wh",
+   "peso": "1.33 kg"
+  }
+ },
+ {
+  "base": "Huawei Matebook X Pro",
+  "nombre": "Huawei MateBook X Pro 32GB / 1TB SSD",
+  "variante": "32GB / 1TB SSD",
+  "descripcion": "Ultrabook de aluminio con pantalla táctil FullView 3K, cámara oculta en el teclado y carga rápida USB-C.",
+  "marca": "Huawei",
+  "categoria": "laptops",
+  "precio_pen": 8137,
+  "descuento_ref": 9,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-1165G7",
+   "pantalla": "13.9\" 3K táctil",
+   "sistema_operativo": "Windows 11 Home",
+   "bateria": "56 Wh",
+   "peso": "1.33 kg"
+  }
+ },
+ {
+  "base": "Lenovo Yoga 920",
+  "nombre": "Lenovo Yoga 920 2 en 1 8GB / 256GB SSD",
+  "variante": "8GB / 256GB SSD",
+  "descripcion": "Convertible 2 en 1 con bisagra de reloj, pantalla táctil 4K y lápiz Active Pen para tomar apuntes en clase.",
+  "marca": "Lenovo",
+  "categoria": "laptops",
+  "precio_pen": 4125,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-8550U",
+   "pantalla": "13.9\" 4K UHD táctil",
+   "sistema_operativo": "Windows 11 Home",
+   "bateria": "Hasta 15 h",
+   "peso": "1.37 kg"
+  }
+ },
+ {
+  "base": "Lenovo Yoga 920",
+  "nombre": "Lenovo Yoga 920 2 en 1 16GB / 512GB SSD",
+  "variante": "16GB / 512GB SSD",
+  "descripcion": "Convertible 2 en 1 con bisagra de reloj, pantalla táctil 4K y lápiz Active Pen para tomar apuntes en clase.",
+  "marca": "Lenovo",
+  "categoria": "laptops",
+  "precio_pen": 4867,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-8550U",
+   "pantalla": "13.9\" 4K UHD táctil",
+   "sistema_operativo": "Windows 11 Home",
+   "bateria": "Hasta 15 h",
+   "peso": "1.37 kg"
+  }
+ },
+ {
+  "base": "Lenovo Yoga 920",
+  "nombre": "Lenovo Yoga 920 2 en 1 16GB / 1TB SSD",
+  "variante": "16GB / 1TB SSD",
+  "descripcion": "Convertible 2 en 1 con bisagra de reloj, pantalla táctil 4K y lápiz Active Pen para tomar apuntes en clase.",
+  "marca": "Lenovo",
+  "categoria": "laptops",
+  "precio_pen": 5445,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-8550U",
+   "pantalla": "13.9\" 4K UHD táctil",
+   "sistema_operativo": "Windows 11 Home",
+   "bateria": "Hasta 15 h",
+   "peso": "1.37 kg"
+  }
+ },
+ {
+  "base": "Lenovo Yoga 920",
+  "nombre": "Lenovo Yoga 920 2 en 1 32GB / 1TB SSD",
+  "variante": "32GB / 1TB SSD",
+  "descripcion": "Convertible 2 en 1 con bisagra de reloj, pantalla táctil 4K y lápiz Active Pen para tomar apuntes en clase.",
+  "marca": "Lenovo",
+  "categoria": "laptops",
+  "precio_pen": 6394,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-8550U",
+   "pantalla": "13.9\" 4K UHD táctil",
+   "sistema_operativo": "Windows 11 Home",
+   "bateria": "Hasta 15 h",
+   "peso": "1.37 kg"
+  }
+ },
+ {
+  "base": "New DELL XPS 13 9300 Laptop",
+  "nombre": "Dell XPS 13 9300 8GB / 256GB SSD",
+  "variante": "8GB / 256GB SSD",
+  "descripcion": "Ultrabook premium con pantalla InfinityEdge 16:10 casi sin bordes, chasis de aluminio CNC y teclado retroiluminado.",
+  "marca": "Dell",
+  "categoria": "laptops",
+  "precio_pen": 5625,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-1065G7",
+   "pantalla": "13.4\" FHD+ InfinityEdge",
+   "sistema_operativo": "Windows 11 Pro",
+   "bateria": "52 Wh",
+   "peso": "1.2 kg"
+  }
+ },
+ {
+  "base": "New DELL XPS 13 9300 Laptop",
+  "nombre": "Dell XPS 13 9300 16GB / 512GB SSD",
+  "variante": "16GB / 512GB SSD",
+  "descripcion": "Ultrabook premium con pantalla InfinityEdge 16:10 casi sin bordes, chasis de aluminio CNC y teclado retroiluminado.",
+  "marca": "Dell",
+  "categoria": "laptops",
+  "precio_pen": 6637,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-1065G7",
+   "pantalla": "13.4\" FHD+ InfinityEdge",
+   "sistema_operativo": "Windows 11 Pro",
+   "bateria": "52 Wh",
+   "peso": "1.2 kg"
+  }
+ },
+ {
+  "base": "New DELL XPS 13 9300 Laptop",
+  "nombre": "Dell XPS 13 9300 16GB / 1TB SSD",
+  "variante": "16GB / 1TB SSD",
+  "descripcion": "Ultrabook premium con pantalla InfinityEdge 16:10 casi sin bordes, chasis de aluminio CNC y teclado retroiluminado.",
+  "marca": "Dell",
+  "categoria": "laptops",
+  "precio_pen": 7425,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-1065G7",
+   "pantalla": "13.4\" FHD+ InfinityEdge",
+   "sistema_operativo": "Windows 11 Pro",
+   "bateria": "52 Wh",
+   "peso": "1.2 kg"
+  }
+ },
+ {
+  "base": "New DELL XPS 13 9300 Laptop",
+  "nombre": "Dell XPS 13 9300 32GB / 1TB SSD",
+  "variante": "32GB / 1TB SSD",
+  "descripcion": "Ultrabook premium con pantalla InfinityEdge 16:10 casi sin bordes, chasis de aluminio CNC y teclado retroiluminado.",
+  "marca": "Dell",
+  "categoria": "laptops",
+  "precio_pen": 8719,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp",
+   "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/3.webp"
+  ],
+  "especificaciones": {
+   "procesador": "Intel Core i7-1065G7",
+   "pantalla": "13.4\" FHD+ InfinityEdge",
+   "sistema_operativo": "Windows 11 Pro",
+   "bateria": "52 Wh",
+   "peso": "1.2 kg"
+  }
+ },
+ {
+  "base": "iPhone 5s",
+  "nombre": "iPhone 5s Reacondicionado 64GB",
+  "variante": "64GB",
+  "descripcion": "Clásico compacto de Apple con Touch ID, reacondicionado y con garantía de 6 meses.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 750,
+  "descuento_ref": 13,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "4\" Retina",
+   "camara": "8 MP",
+   "chip": "Apple A7"
+  }
+ },
+ {
+  "base": "iPhone 5s",
+  "nombre": "iPhone 5s Reacondicionado 128GB",
+  "variante": "128GB",
+  "descripcion": "Clásico compacto de Apple con Touch ID, reacondicionado y con garantía de 6 meses.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 840,
+  "descuento_ref": 13,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "4\" Retina",
+   "camara": "8 MP",
+   "chip": "Apple A7"
+  }
+ },
+ {
+  "base": "iPhone 5s",
+  "nombre": "iPhone 5s Reacondicionado 256GB",
+  "variante": "256GB",
+  "descripcion": "Clásico compacto de Apple con Touch ID, reacondicionado y con garantía de 6 meses.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 960,
+  "descuento_ref": 13,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "4\" Retina",
+   "camara": "8 MP",
+   "chip": "Apple A7"
+  }
+ },
+ {
+  "base": "iPhone 6",
+  "nombre": "iPhone 6 Reacondicionado 64GB",
+  "variante": "64GB",
+  "descripcion": "iPhone de pantalla Retina HD de 4.7\", reacondicionado certificado con batería nueva.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 1125,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "4.7\" Retina HD",
+   "camara": "8 MP",
+   "chip": "Apple A8"
+  }
+ },
+ {
+  "base": "iPhone 6",
+  "nombre": "iPhone 6 Reacondicionado 128GB",
+  "variante": "128GB",
+  "descripcion": "iPhone de pantalla Retina HD de 4.7\", reacondicionado certificado con batería nueva.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 1260,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "4.7\" Retina HD",
+   "camara": "8 MP",
+   "chip": "Apple A8"
+  }
+ },
+ {
+  "base": "iPhone 6",
+  "nombre": "iPhone 6 Reacondicionado 256GB",
+  "variante": "256GB",
+  "descripcion": "iPhone de pantalla Retina HD de 4.7\", reacondicionado certificado con batería nueva.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 1440,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "4.7\" Retina HD",
+   "camara": "8 MP",
+   "chip": "Apple A8"
+  }
+ },
+ {
+  "base": "iPhone 13 Pro",
+  "nombre": "iPhone 13 Pro 64GB",
+  "variante": "64GB",
+  "descripcion": "Pantalla Super Retina XDR con ProMotion 120 Hz, triple cámara de 12 MP y chip A15 Bionic.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 4125,
+  "descuento_ref": 9,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.1\" Super Retina XDR 120 Hz",
+   "camara": "Triple 12 MP",
+   "chip": "Apple A15 Bionic",
+   "5g": true
+  }
+ },
+ {
+  "base": "iPhone 13 Pro",
+  "nombre": "iPhone 13 Pro 128GB",
+  "variante": "128GB",
+  "descripcion": "Pantalla Super Retina XDR con ProMotion 120 Hz, triple cámara de 12 MP y chip A15 Bionic.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 4620,
+  "descuento_ref": 9,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.1\" Super Retina XDR 120 Hz",
+   "camara": "Triple 12 MP",
+   "chip": "Apple A15 Bionic",
+   "5g": true
+  }
+ },
+ {
+  "base": "iPhone 13 Pro",
+  "nombre": "iPhone 13 Pro 256GB",
+  "variante": "256GB",
+  "descripcion": "Pantalla Super Retina XDR con ProMotion 120 Hz, triple cámara de 12 MP y chip A15 Bionic.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 5280,
+  "descuento_ref": 9,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.1\" Super Retina XDR 120 Hz",
+   "camara": "Triple 12 MP",
+   "chip": "Apple A15 Bionic",
+   "5g": true
+  }
+ },
+ {
+  "base": "iPhone X",
+  "nombre": "iPhone X 64GB",
+  "variante": "64GB",
+  "descripcion": "Diseño todo pantalla OLED, Face ID y doble cámara con modo retrato.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 3375,
+  "descuento_ref": 20,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "5.8\" OLED",
+   "camara": "Doble 12 MP",
+   "chip": "Apple A11 Bionic"
+  }
+ },
+ {
+  "base": "iPhone X",
+  "nombre": "iPhone X 128GB",
+  "variante": "128GB",
+  "descripcion": "Diseño todo pantalla OLED, Face ID y doble cámara con modo retrato.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 3780,
+  "descuento_ref": 20,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "5.8\" OLED",
+   "camara": "Doble 12 MP",
+   "chip": "Apple A11 Bionic"
+  }
+ },
+ {
+  "base": "iPhone X",
+  "nombre": "iPhone X 256GB",
+  "variante": "256GB",
+  "descripcion": "Diseño todo pantalla OLED, Face ID y doble cámara con modo retrato.",
+  "marca": "Apple",
+  "categoria": "smartphones",
+  "precio_pen": 4320,
+  "descuento_ref": 20,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "5.8\" OLED",
+   "camara": "Doble 12 MP",
+   "chip": "Apple A11 Bionic"
+  }
+ },
+ {
+  "base": "Oppo A57",
+  "nombre": "OPPO A57 64GB",
+  "variante": "64GB",
+  "descripcion": "Smartphone de batería de larga duración de 5000 mAh con carga rápida SUPERVOOC de 33 W.",
+  "marca": "Oppo",
+  "categoria": "smartphones",
+  "precio_pen": 937,
+  "descuento_ref": 2,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.56\" HD+",
+   "camara": "13 MP + 2 MP",
+   "bateria": "5000 mAh"
+  }
+ },
+ {
+  "base": "Oppo A57",
+  "nombre": "OPPO A57 128GB",
+  "variante": "128GB",
+  "descripcion": "Smartphone de batería de larga duración de 5000 mAh con carga rápida SUPERVOOC de 33 W.",
+  "marca": "Oppo",
+  "categoria": "smartphones",
+  "precio_pen": 1050,
+  "descuento_ref": 2,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.56\" HD+",
+   "camara": "13 MP + 2 MP",
+   "bateria": "5000 mAh"
+  }
+ },
+ {
+  "base": "Oppo A57",
+  "nombre": "OPPO A57 256GB",
+  "variante": "256GB",
+  "descripcion": "Smartphone de batería de larga duración de 5000 mAh con carga rápida SUPERVOOC de 33 W.",
+  "marca": "Oppo",
+  "categoria": "smartphones",
+  "precio_pen": 1200,
+  "descuento_ref": 2,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.56\" HD+",
+   "camara": "13 MP + 2 MP",
+   "bateria": "5000 mAh"
+  }
+ },
+ {
+  "base": "Oppo F19 Pro Plus",
+  "nombre": "OPPO F19 Pro+ 5G 64GB",
+  "variante": "64GB",
+  "descripcion": "Pantalla AMOLED, cuádruple cámara de 48 MP y carga flash de 50 W.",
+  "marca": "Oppo",
+  "categoria": "smartphones",
+  "precio_pen": 1500,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.43\" AMOLED",
+   "camara": "Cuádruple 48 MP",
+   "bateria": "4310 mAh",
+   "5g": true
+  }
+ },
+ {
+  "base": "Oppo F19 Pro Plus",
+  "nombre": "OPPO F19 Pro+ 5G 128GB",
+  "variante": "128GB",
+  "descripcion": "Pantalla AMOLED, cuádruple cámara de 48 MP y carga flash de 50 W.",
+  "marca": "Oppo",
+  "categoria": "smartphones",
+  "precio_pen": 1680,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.43\" AMOLED",
+   "camara": "Cuádruple 48 MP",
+   "bateria": "4310 mAh",
+   "5g": true
+  }
+ },
+ {
+  "base": "Oppo F19 Pro Plus",
+  "nombre": "OPPO F19 Pro+ 5G 256GB",
+  "variante": "256GB",
+  "descripcion": "Pantalla AMOLED, cuádruple cámara de 48 MP y carga flash de 50 W.",
+  "marca": "Oppo",
+  "categoria": "smartphones",
+  "precio_pen": 1920,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.43\" AMOLED",
+   "camara": "Cuádruple 48 MP",
+   "bateria": "4310 mAh",
+   "5g": true
+  }
+ },
+ {
+  "base": "Oppo K1",
+  "nombre": "OPPO K1 64GB",
+  "variante": "64GB",
+  "descripcion": "Lector de huellas en pantalla, cámara dual con IA y diseño degradado.",
+  "marca": "Oppo",
+  "categoria": "smartphones",
+  "precio_pen": 1125,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/3.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.4\" AMOLED",
+   "camara": "16 MP + 2 MP",
+   "bateria": "3600 mAh"
+  }
+ },
+ {
+  "base": "Oppo K1",
+  "nombre": "OPPO K1 128GB",
+  "variante": "128GB",
+  "descripcion": "Lector de huellas en pantalla, cámara dual con IA y diseño degradado.",
+  "marca": "Oppo",
+  "categoria": "smartphones",
+  "precio_pen": 1260,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/3.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.4\" AMOLED",
+   "camara": "16 MP + 2 MP",
+   "bateria": "3600 mAh"
+  }
+ },
+ {
+  "base": "Oppo K1",
+  "nombre": "OPPO K1 256GB",
+  "variante": "256GB",
+  "descripcion": "Lector de huellas en pantalla, cámara dual con IA y diseño degradado.",
+  "marca": "Oppo",
+  "categoria": "smartphones",
+  "precio_pen": 1440,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/3.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.4\" AMOLED",
+   "camara": "16 MP + 2 MP",
+   "bateria": "3600 mAh"
+  }
+ },
+ {
+  "base": "Realme C35",
+  "nombre": "realme C35 64GB",
+  "variante": "64GB",
+  "descripcion": "Cámara triple de 50 MP con IA, batería de 5000 mAh y diseño delgado de 8.1 mm.",
+  "marca": "Realme",
+  "categoria": "smartphones",
+  "precio_pen": 562,
+  "descuento_ref": 15,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.6\" FHD+",
+   "camara": "Triple 50 MP",
+   "bateria": "5000 mAh"
+  }
+ },
+ {
+  "base": "Realme C35",
+  "nombre": "realme C35 128GB",
+  "variante": "128GB",
+  "descripcion": "Cámara triple de 50 MP con IA, batería de 5000 mAh y diseño delgado de 8.1 mm.",
+  "marca": "Realme",
+  "categoria": "smartphones",
+  "precio_pen": 630,
+  "descuento_ref": 15,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.6\" FHD+",
+   "camara": "Triple 50 MP",
+   "bateria": "5000 mAh"
+  }
+ },
+ {
+  "base": "Realme C35",
+  "nombre": "realme C35 256GB",
+  "variante": "256GB",
+  "descripcion": "Cámara triple de 50 MP con IA, batería de 5000 mAh y diseño delgado de 8.1 mm.",
+  "marca": "Realme",
+  "categoria": "smartphones",
+  "precio_pen": 720,
+  "descuento_ref": 15,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.6\" FHD+",
+   "camara": "Triple 50 MP",
+   "bateria": "5000 mAh"
+  }
+ },
+ {
+  "base": "Realme X",
+  "nombre": "realme X 64GB",
+  "variante": "64GB",
+  "descripcion": "Pantalla completa sin notch con cámara pop-up y sensor Sony de 48 MP.",
+  "marca": "Realme",
+  "categoria": "smartphones",
+  "precio_pen": 1125,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.53\" AMOLED",
+   "camara": "48 MP + 5 MP",
+   "bateria": "3765 mAh"
+  }
+ },
+ {
+  "base": "Realme X",
+  "nombre": "realme X 128GB",
+  "variante": "128GB",
+  "descripcion": "Pantalla completa sin notch con cámara pop-up y sensor Sony de 48 MP.",
+  "marca": "Realme",
+  "categoria": "smartphones",
+  "precio_pen": 1260,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.53\" AMOLED",
+   "camara": "48 MP + 5 MP",
+   "bateria": "3765 mAh"
+  }
+ },
+ {
+  "base": "Realme X",
+  "nombre": "realme X 256GB",
+  "variante": "256GB",
+  "descripcion": "Pantalla completa sin notch con cámara pop-up y sensor Sony de 48 MP.",
+  "marca": "Realme",
+  "categoria": "smartphones",
+  "precio_pen": 1440,
+  "descuento_ref": 7,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-x/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.53\" AMOLED",
+   "camara": "48 MP + 5 MP",
+   "bateria": "3765 mAh"
+  }
+ },
+ {
+  "base": "Realme XT",
+  "nombre": "realme XT 64GB",
+  "variante": "64GB",
+  "descripcion": "Primer smartphone con cámara cuádruple de 64 MP de la marca y carga VOOC 4.0.",
+  "marca": "Realme",
+  "categoria": "smartphones",
+  "precio_pen": 1312,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.4\" Super AMOLED",
+   "camara": "Cuádruple 64 MP",
+   "bateria": "4000 mAh"
+  }
+ },
+ {
+  "base": "Realme XT",
+  "nombre": "realme XT 128GB",
+  "variante": "128GB",
+  "descripcion": "Primer smartphone con cámara cuádruple de 64 MP de la marca y carga VOOC 4.0.",
+  "marca": "Realme",
+  "categoria": "smartphones",
+  "precio_pen": 1470,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.4\" Super AMOLED",
+   "camara": "Cuádruple 64 MP",
+   "bateria": "4000 mAh"
+  }
+ },
+ {
+  "base": "Realme XT",
+  "nombre": "realme XT 256GB",
+  "variante": "256GB",
+  "descripcion": "Primer smartphone con cámara cuádruple de 64 MP de la marca y carga VOOC 4.0.",
+  "marca": "Realme",
+  "categoria": "smartphones",
+  "precio_pen": 1680,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.4\" Super AMOLED",
+   "camara": "Cuádruple 64 MP",
+   "bateria": "4000 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy S7",
+  "nombre": "Samsung Galaxy S7 64GB",
+  "variante": "64GB",
+  "descripcion": "Resistente al agua IP68, cámara Dual Pixel y pantalla Super AMOLED Always On.",
+  "marca": "Samsung",
+  "categoria": "smartphones",
+  "precio_pen": 1125,
+  "descuento_ref": 20,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "5.1\" Super AMOLED",
+   "camara": "12 MP Dual Pixel",
+   "bateria": "3000 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy S7",
+  "nombre": "Samsung Galaxy S7 128GB",
+  "variante": "128GB",
+  "descripcion": "Resistente al agua IP68, cámara Dual Pixel y pantalla Super AMOLED Always On.",
+  "marca": "Samsung",
+  "categoria": "smartphones",
+  "precio_pen": 1260,
+  "descuento_ref": 20,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "5.1\" Super AMOLED",
+   "camara": "12 MP Dual Pixel",
+   "bateria": "3000 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy S7",
+  "nombre": "Samsung Galaxy S7 256GB",
+  "variante": "256GB",
+  "descripcion": "Resistente al agua IP68, cámara Dual Pixel y pantalla Super AMOLED Always On.",
+  "marca": "Samsung",
+  "categoria": "smartphones",
+  "precio_pen": 1440,
+  "descuento_ref": 20,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "5.1\" Super AMOLED",
+   "camara": "12 MP Dual Pixel",
+   "bateria": "3000 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy S8",
+  "nombre": "Samsung Galaxy S8 64GB",
+  "variante": "64GB",
+  "descripcion": "Pantalla Infinity curva, asistente Bixby y desbloqueo por iris.",
+  "marca": "Samsung",
+  "categoria": "smartphones",
+  "precio_pen": 1875,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "5.8\" Infinity Display",
+   "camara": "12 MP",
+   "bateria": "3000 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy S8",
+  "nombre": "Samsung Galaxy S8 128GB",
+  "variante": "128GB",
+  "descripcion": "Pantalla Infinity curva, asistente Bixby y desbloqueo por iris.",
+  "marca": "Samsung",
+  "categoria": "smartphones",
+  "precio_pen": 2100,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "5.8\" Infinity Display",
+   "camara": "12 MP",
+   "bateria": "3000 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy S8",
+  "nombre": "Samsung Galaxy S8 256GB",
+  "variante": "256GB",
+  "descripcion": "Pantalla Infinity curva, asistente Bixby y desbloqueo por iris.",
+  "marca": "Samsung",
+  "categoria": "smartphones",
+  "precio_pen": 2400,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "5.8\" Infinity Display",
+   "camara": "12 MP",
+   "bateria": "3000 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy S10",
+  "nombre": "Samsung Galaxy S10 64GB",
+  "variante": "64GB",
+  "descripcion": "Pantalla Dynamic AMOLED con lector ultrasónico y cámara triple profesional.",
+  "marca": "Samsung",
+  "categoria": "smartphones",
+  "precio_pen": 2625,
+  "descuento_ref": 6,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.1\" Dynamic AMOLED",
+   "camara": "Triple 12/12/16 MP",
+   "bateria": "3400 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy S10",
+  "nombre": "Samsung Galaxy S10 128GB",
+  "variante": "128GB",
+  "descripcion": "Pantalla Dynamic AMOLED con lector ultrasónico y cámara triple profesional.",
+  "marca": "Samsung",
+  "categoria": "smartphones",
+  "precio_pen": 2940,
+  "descuento_ref": 6,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.1\" Dynamic AMOLED",
+   "camara": "Triple 12/12/16 MP",
+   "bateria": "3400 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy S10",
+  "nombre": "Samsung Galaxy S10 256GB",
+  "variante": "256GB",
+  "descripcion": "Pantalla Dynamic AMOLED con lector ultrasónico y cámara triple profesional.",
+  "marca": "Samsung",
+  "categoria": "smartphones",
+  "precio_pen": 3360,
+  "descuento_ref": 6,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.1\" Dynamic AMOLED",
+   "camara": "Triple 12/12/16 MP",
+   "bateria": "3400 mAh"
+  }
+ },
+ {
+  "base": "Vivo S1",
+  "nombre": "vivo S1 64GB",
+  "variante": "64GB",
+  "descripcion": "Cámara frontal de 32 MP, triple cámara posterior y batería de 4500 mAh.",
+  "marca": "Vivo",
+  "categoria": "smartphones",
+  "precio_pen": 937,
+  "descuento_ref": 10,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.38\" Super AMOLED",
+   "camara": "Triple 16 MP",
+   "bateria": "4500 mAh"
+  }
+ },
+ {
+  "base": "Vivo S1",
+  "nombre": "vivo S1 128GB",
+  "variante": "128GB",
+  "descripcion": "Cámara frontal de 32 MP, triple cámara posterior y batería de 4500 mAh.",
+  "marca": "Vivo",
+  "categoria": "smartphones",
+  "precio_pen": 1050,
+  "descuento_ref": 10,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.38\" Super AMOLED",
+   "camara": "Triple 16 MP",
+   "bateria": "4500 mAh"
+  }
+ },
+ {
+  "base": "Vivo S1",
+  "nombre": "vivo S1 256GB",
+  "variante": "256GB",
+  "descripcion": "Cámara frontal de 32 MP, triple cámara posterior y batería de 4500 mAh.",
+  "marca": "Vivo",
+  "categoria": "smartphones",
+  "precio_pen": 1200,
+  "descuento_ref": 10,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.38\" Super AMOLED",
+   "camara": "Triple 16 MP",
+   "bateria": "4500 mAh"
+  }
+ },
+ {
+  "base": "Vivo V9",
+  "nombre": "vivo V9 64GB",
+  "variante": "64GB",
+  "descripcion": "Pantalla FullView de 6.3\" y selfie de 24 MP con IA.",
+  "marca": "Vivo",
+  "categoria": "smartphones",
+  "precio_pen": 1125,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.3\" FullView",
+   "camara": "16 MP + 5 MP",
+   "bateria": "3260 mAh"
+  }
+ },
+ {
+  "base": "Vivo V9",
+  "nombre": "vivo V9 128GB",
+  "variante": "128GB",
+  "descripcion": "Pantalla FullView de 6.3\" y selfie de 24 MP con IA.",
+  "marca": "Vivo",
+  "categoria": "smartphones",
+  "precio_pen": 1260,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.3\" FullView",
+   "camara": "16 MP + 5 MP",
+   "bateria": "3260 mAh"
+  }
+ },
+ {
+  "base": "Vivo V9",
+  "nombre": "vivo V9 256GB",
+  "variante": "256GB",
+  "descripcion": "Pantalla FullView de 6.3\" y selfie de 24 MP con IA.",
+  "marca": "Vivo",
+  "categoria": "smartphones",
+  "precio_pen": 1440,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.3\" FullView",
+   "camara": "16 MP + 5 MP",
+   "bateria": "3260 mAh"
+  }
+ },
+ {
+  "base": "Vivo X21",
+  "nombre": "vivo X21 64GB",
+  "variante": "64GB",
+  "descripcion": "Primer smartphone con lector de huellas bajo la pantalla y cámara dual con IA.",
+  "marca": "Vivo",
+  "categoria": "smartphones",
+  "precio_pen": 1875,
+  "descuento_ref": 17,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.28\" Super AMOLED",
+   "camara": "Doble 12 MP",
+   "bateria": "3200 mAh"
+  }
+ },
+ {
+  "base": "Vivo X21",
+  "nombre": "vivo X21 128GB",
+  "variante": "128GB",
+  "descripcion": "Primer smartphone con lector de huellas bajo la pantalla y cámara dual con IA.",
+  "marca": "Vivo",
+  "categoria": "smartphones",
+  "precio_pen": 2100,
+  "descuento_ref": 17,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.28\" Super AMOLED",
+   "camara": "Doble 12 MP",
+   "bateria": "3200 mAh"
+  }
+ },
+ {
+  "base": "Vivo X21",
+  "nombre": "vivo X21 256GB",
+  "variante": "256GB",
+  "descripcion": "Primer smartphone con lector de huellas bajo la pantalla y cámara dual con IA.",
+  "marca": "Vivo",
+  "categoria": "smartphones",
+  "precio_pen": 2400,
+  "descuento_ref": 17,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/2.webp",
+   "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "6.28\" Super AMOLED",
+   "camara": "Doble 12 MP",
+   "bateria": "3200 mAh"
+  }
+ },
+ {
+  "base": "iPad Mini 2021 Starlight",
+  "nombre": "iPad mini 2021 Blanco Estelar 64GB Wi-Fi",
+  "variante": "64GB Wi-Fi",
+  "descripcion": "Tablet compacta de 8.3\" con chip A15 Bionic, USB-C y compatibilidad con Apple Pencil 2.",
+  "marca": "Apple",
+  "categoria": "tablets",
+  "precio_pen": 1875,
+  "descuento_ref": 4,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/3.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "8.3\" Liquid Retina",
+   "chip": "Apple A15 Bionic",
+   "conectividad": "Wi-Fi 6"
+  }
+ },
+ {
+  "base": "iPad Mini 2021 Starlight",
+  "nombre": "iPad mini 2021 Blanco Estelar 128GB Wi-Fi",
+  "variante": "128GB Wi-Fi",
+  "descripcion": "Tablet compacta de 8.3\" con chip A15 Bionic, USB-C y compatibilidad con Apple Pencil 2.",
+  "marca": "Apple",
+  "categoria": "tablets",
+  "precio_pen": 2156,
+  "descuento_ref": 4,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/3.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "8.3\" Liquid Retina",
+   "chip": "Apple A15 Bionic",
+   "conectividad": "Wi-Fi 6"
+  }
+ },
+ {
+  "base": "iPad Mini 2021 Starlight",
+  "nombre": "iPad mini 2021 Blanco Estelar 256GB Wi-Fi + 5G",
+  "variante": "256GB Wi-Fi + 5G",
+  "descripcion": "Tablet compacta de 8.3\" con chip A15 Bionic, USB-C y compatibilidad con Apple Pencil 2.",
+  "marca": "Apple",
+  "categoria": "tablets",
+  "precio_pen": 2625,
+  "descuento_ref": 4,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/3.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "8.3\" Liquid Retina",
+   "chip": "Apple A15 Bionic",
+   "conectividad": "Wi-Fi 6"
+  }
+ },
+ {
+  "base": "Samsung Galaxy Tab S8 Plus Grey",
+  "nombre": "Samsung Galaxy Tab S8+ Gris 64GB Wi-Fi",
+  "variante": "64GB Wi-Fi",
+  "descripcion": "Tablet premium con pantalla Super AMOLED de 12.4\" y S Pen incluido.",
+  "marca": "Samsung",
+  "categoria": "tablets",
+  "precio_pen": 2250,
+  "descuento_ref": 13,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/3.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "12.4\" Super AMOLED 120 Hz",
+   "procesador": "Snapdragon 8 Gen 1",
+   "s_pen": true
+  }
+ },
+ {
+  "base": "Samsung Galaxy Tab S8 Plus Grey",
+  "nombre": "Samsung Galaxy Tab S8+ Gris 128GB Wi-Fi",
+  "variante": "128GB Wi-Fi",
+  "descripcion": "Tablet premium con pantalla Super AMOLED de 12.4\" y S Pen incluido.",
+  "marca": "Samsung",
+  "categoria": "tablets",
+  "precio_pen": 2587,
+  "descuento_ref": 13,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/3.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "12.4\" Super AMOLED 120 Hz",
+   "procesador": "Snapdragon 8 Gen 1",
+   "s_pen": true
+  }
+ },
+ {
+  "base": "Samsung Galaxy Tab S8 Plus Grey",
+  "nombre": "Samsung Galaxy Tab S8+ Gris 256GB Wi-Fi + 5G",
+  "variante": "256GB Wi-Fi + 5G",
+  "descripcion": "Tablet premium con pantalla Super AMOLED de 12.4\" y S Pen incluido.",
+  "marca": "Samsung",
+  "categoria": "tablets",
+  "precio_pen": 3150,
+  "descuento_ref": 13,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/3.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "12.4\" Super AMOLED 120 Hz",
+   "procesador": "Snapdragon 8 Gen 1",
+   "s_pen": true
+  }
+ },
+ {
+  "base": "Samsung Galaxy Tab White",
+  "nombre": "Samsung Galaxy Tab A8 Blanca 64GB Wi-Fi",
+  "variante": "64GB Wi-Fi",
+  "descripcion": "Tablet familiar de 10.5\" ideal para clases virtuales y entretenimiento.",
+  "marca": "Samsung",
+  "categoria": "tablets",
+  "precio_pen": 1312,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/3.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "10.5\" TFT",
+   "procesador": "Unisoc T618",
+   "bateria": "7040 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy Tab White",
+  "nombre": "Samsung Galaxy Tab A8 Blanca 128GB Wi-Fi",
+  "variante": "128GB Wi-Fi",
+  "descripcion": "Tablet familiar de 10.5\" ideal para clases virtuales y entretenimiento.",
+  "marca": "Samsung",
+  "categoria": "tablets",
+  "precio_pen": 1509,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/3.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "10.5\" TFT",
+   "procesador": "Unisoc T618",
+   "bateria": "7040 mAh"
+  }
+ },
+ {
+  "base": "Samsung Galaxy Tab White",
+  "nombre": "Samsung Galaxy Tab A8 Blanca 256GB Wi-Fi + 5G",
+  "variante": "256GB Wi-Fi + 5G",
+  "descripcion": "Tablet familiar de 10.5\" ideal para clases virtuales y entretenimiento.",
+  "marca": "Samsung",
+  "categoria": "tablets",
+  "precio_pen": 1837,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/2.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/3.webp",
+   "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/4.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "10.5\" TFT",
+   "procesador": "Unisoc T618",
+   "bateria": "7040 mAh"
+  }
+ },
+ {
+  "base": "Amazon Echo Plus",
+  "nombre": "Amazon Echo Plus",
+  "variante": "Estándar",
+  "descripcion": "Parlante inteligente con Alexa y hub Zigbee integrado para domótica.",
+  "marca": "Amazon",
+  "categoria": "audio",
+  "precio_pen": 375,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/2.webp"
+  ],
+  "especificaciones": {
+   "conectividad": "Wi-Fi, Bluetooth, Zigbee",
+   "asistente": "Alexa"
+  }
+ },
+ {
+  "base": "Amazon Echo Plus",
+  "nombre": "Amazon Echo Plus Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Parlante inteligente con Alexa y hub Zigbee integrado para domótica.",
+  "marca": "Amazon",
+  "categoria": "audio",
+  "precio_pen": 469,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/2.webp"
+  ],
+  "especificaciones": {
+   "conectividad": "Wi-Fi, Bluetooth, Zigbee",
+   "asistente": "Alexa"
+  }
+ },
+ {
+  "base": "Apple Airpods",
+  "nombre": "Apple AirPods (2.ª gen)",
+  "variante": "Estándar",
+  "descripcion": "Audífonos inalámbricos con chip H1, emparejamiento instantáneo y estuche de carga.",
+  "marca": "Apple",
+  "categoria": "audio",
+  "precio_pen": 487,
+  "descuento_ref": 16,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/2.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/3.webp"
+  ],
+  "especificaciones": {
+   "autonomia": "Hasta 24 h con estuche",
+   "chip": "Apple H1"
+  }
+ },
+ {
+  "base": "Apple Airpods",
+  "nombre": "Apple AirPods (2.ª gen) Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Audífonos inalámbricos con chip H1, emparejamiento instantáneo y estuche de carga.",
+  "marca": "Apple",
+  "categoria": "audio",
+  "precio_pen": 609,
+  "descuento_ref": 16,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/2.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/3.webp"
+  ],
+  "especificaciones": {
+   "autonomia": "Hasta 24 h con estuche",
+   "chip": "Apple H1"
+  }
+ },
+ {
+  "base": "Apple AirPods Max Silver",
+  "nombre": "Apple AirPods Max Plata",
+  "variante": "Estándar",
+  "descripcion": "Audífonos over-ear con cancelación activa de ruido y audio espacial.",
+  "marca": "Apple",
+  "categoria": "audio",
+  "precio_pen": 2062,
+  "descuento_ref": 14,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp"
+  ],
+  "especificaciones": {
+   "autonomia": "20 h",
+   "cancelacion_ruido": true
+  }
+ },
+ {
+  "base": "Apple AirPods Max Silver",
+  "nombre": "Apple AirPods Max Plata Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Audífonos over-ear con cancelación activa de ruido y audio espacial.",
+  "marca": "Apple",
+  "categoria": "audio",
+  "precio_pen": 2578,
+  "descuento_ref": 14,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp"
+  ],
+  "especificaciones": {
+   "autonomia": "20 h",
+   "cancelacion_ruido": true
+  }
+ },
+ {
+  "base": "Apple Airpower Wireless Charger",
+  "nombre": "Cargador Inalámbrico MagSafe Duo",
+  "variante": "Estándar",
+  "descripcion": "Base de carga inalámbrica para iPhone, AirPods y Apple Watch.",
+  "marca": "Apple",
+  "categoria": "accesorios",
+  "precio_pen": 300,
+  "descuento_ref": 4,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp"
+  ],
+  "especificaciones": {
+   "potencia": "15 W",
+   "conector": "USB-C"
+  }
+ },
+ {
+  "base": "Apple Airpower Wireless Charger",
+  "nombre": "Cargador Inalámbrico MagSafe Duo Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Base de carga inalámbrica para iPhone, AirPods y Apple Watch.",
+  "marca": "Apple",
+  "categoria": "accesorios",
+  "precio_pen": 375,
+  "descuento_ref": 4,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp"
+  ],
+  "especificaciones": {
+   "potencia": "15 W",
+   "conector": "USB-C"
+  }
+ },
+ {
+  "base": "Apple HomePod Mini Cosmic Grey",
+  "nombre": "Apple HomePod mini Gris Espacial",
+  "variante": "Estándar",
+  "descripcion": "Parlante inteligente con Siri y sonido de 360°.",
+  "marca": "Apple",
+  "categoria": "audio",
+  "precio_pen": 375,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp"
+  ],
+  "especificaciones": {
+   "conectividad": "Wi-Fi, Bluetooth 5.0",
+   "asistente": "Siri"
+  }
+ },
+ {
+  "base": "Apple HomePod Mini Cosmic Grey",
+  "nombre": "Apple HomePod mini Gris Espacial Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Parlante inteligente con Siri y sonido de 360°.",
+  "marca": "Apple",
+  "categoria": "audio",
+  "precio_pen": 469,
+  "descuento_ref": 18,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp"
+  ],
+  "especificaciones": {
+   "conectividad": "Wi-Fi, Bluetooth 5.0",
+   "asistente": "Siri"
+  }
+ },
+ {
+  "base": "Apple iPhone Charger",
+  "nombre": "Cargador Apple USB-C 20 W",
+  "variante": "Estándar",
+  "descripcion": "Adaptador de corriente USB-C de 20 W para carga rápida de iPhone y iPad.",
+  "marca": "Apple",
+  "categoria": "accesorios",
+  "precio_pen": 75,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/2.webp"
+  ],
+  "especificaciones": {
+   "potencia": "20 W",
+   "conector": "USB-C"
+  }
+ },
+ {
+  "base": "Apple iPhone Charger",
+  "nombre": "Cargador Apple USB-C 20 W Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Adaptador de corriente USB-C de 20 W para carga rápida de iPhone y iPad.",
+  "marca": "Apple",
+  "categoria": "accesorios",
+  "precio_pen": 94,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/2.webp"
+  ],
+  "especificaciones": {
+   "potencia": "20 W",
+   "conector": "USB-C"
+  }
+ },
+ {
+  "base": "Apple MagSafe Battery Pack",
+  "nombre": "Batería MagSafe Apple",
+  "variante": "Estándar",
+  "descripcion": "Batería externa magnética que se acopla al iPhone para cargar en cualquier lugar.",
+  "marca": "Apple",
+  "categoria": "accesorios",
+  "precio_pen": 375,
+  "descuento_ref": 17,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/2.webp"
+  ],
+  "especificaciones": {
+   "capacidad": "1460 mAh",
+   "conector": "Lightning"
+  }
+ },
+ {
+  "base": "Apple MagSafe Battery Pack",
+  "nombre": "Batería MagSafe Apple Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Batería externa magnética que se acopla al iPhone para cargar en cualquier lugar.",
+  "marca": "Apple",
+  "categoria": "accesorios",
+  "precio_pen": 469,
+  "descuento_ref": 17,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/2.webp"
+  ],
+  "especificaciones": {
+   "capacidad": "1460 mAh",
+   "conector": "Lightning"
+  }
+ },
+ {
+  "base": "Apple Watch Series 4 Gold",
+  "nombre": "Apple Watch Series 4 Dorado",
+  "variante": "Estándar",
+  "descripcion": "Reloj inteligente con electrocardiograma, detección de caídas y GPS.",
+  "marca": "Apple",
+  "categoria": "wearables",
+  "precio_pen": 1312,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/2.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "44 mm Retina LTPO",
+   "resistencia": "50 m",
+   "gps": true
+  }
+ },
+ {
+  "base": "Apple Watch Series 4 Gold",
+  "nombre": "Apple Watch Series 4 Dorado Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Reloj inteligente con electrocardiograma, detección de caídas y GPS.",
+  "marca": "Apple",
+  "categoria": "wearables",
+  "precio_pen": 1641,
+  "descuento_ref": 12,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/2.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/3.webp"
+  ],
+  "especificaciones": {
+   "pantalla": "44 mm Retina LTPO",
+   "resistencia": "50 m",
+   "gps": true
+  }
+ },
+ {
+  "base": "Beats Flex Wireless Earphones",
+  "nombre": "Beats Flex Inalámbricos",
+  "variante": "Estándar",
+  "descripcion": "Audífonos in-ear con cable flexible, chip W1 y 12 horas de batería.",
+  "marca": "Beats",
+  "categoria": "audio",
+  "precio_pen": 187,
+  "descuento_ref": 6,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp"
+  ],
+  "especificaciones": {
+   "autonomia": "12 h",
+   "chip": "Apple W1"
+  }
+ },
+ {
+  "base": "Beats Flex Wireless Earphones",
+  "nombre": "Beats Flex Inalámbricos Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Audífonos in-ear con cable flexible, chip W1 y 12 horas de batería.",
+  "marca": "Beats",
+  "categoria": "audio",
+  "precio_pen": 234,
+  "descuento_ref": 6,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp"
+  ],
+  "especificaciones": {
+   "autonomia": "12 h",
+   "chip": "Apple W1"
+  }
+ },
+ {
+  "base": "iPhone 12 Silicone Case with MagSafe Plum",
+  "nombre": "Funda de Silicona MagSafe iPhone 12",
+  "variante": "Estándar",
+  "descripcion": "Funda oficial de silicona con imanes MagSafe integrados y forro de microfibra.",
+  "marca": "Apple",
+  "categoria": "accesorios",
+  "precio_pen": 112,
+  "descuento_ref": 14,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/2.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/3.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/4.webp"
+  ],
+  "especificaciones": {
+   "material": "Silicona",
+   "compatibilidad": "iPhone 12 / 12 Pro"
+  }
+ },
+ {
+  "base": "iPhone 12 Silicone Case with MagSafe Plum",
+  "nombre": "Funda de Silicona MagSafe iPhone 12 Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Funda oficial de silicona con imanes MagSafe integrados y forro de microfibra.",
+  "marca": "Apple",
+  "categoria": "accesorios",
+  "precio_pen": 141,
+  "descuento_ref": 14,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/2.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/3.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/4.webp"
+  ],
+  "especificaciones": {
+   "material": "Silicona",
+   "compatibilidad": "iPhone 12 / 12 Pro"
+  }
+ },
+ {
+  "base": "Monopod",
+  "nombre": "Monopie Profesional para Cámara",
+  "variante": "Estándar",
+  "descripcion": "Monopie de aluminio ajustable para cámaras y smartphones.",
+  "marca": "TechGear",
+  "categoria": "accesorios",
+  "precio_pen": 75,
+  "descuento_ref": 9,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/2.webp"
+  ],
+  "especificaciones": {
+   "material": "Aluminio",
+   "altura_max": "160 cm"
+  }
+ },
+ {
+  "base": "Monopod",
+  "nombre": "Monopie Profesional para Cámara Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Monopie de aluminio ajustable para cámaras y smartphones.",
+  "marca": "TechGear",
+  "categoria": "accesorios",
+  "precio_pen": 94,
+  "descuento_ref": 9,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/2.webp"
+  ],
+  "especificaciones": {
+   "material": "Aluminio",
+   "altura_max": "160 cm"
+  }
+ },
+ {
+  "base": "Selfie Lamp with iPhone",
+  "nombre": "Aro de Luz LED para Selfie",
+  "variante": "Estándar",
+  "descripcion": "Lámpara LED con clip para smartphone, 3 tonos de luz para streaming y videollamadas.",
+  "marca": "GadgetMaster",
+  "categoria": "accesorios",
+  "precio_pen": 56,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp"
+  ],
+  "especificaciones": {
+   "tonos": 3,
+   "alimentacion": "USB recargable"
+  }
+ },
+ {
+  "base": "Selfie Lamp with iPhone",
+  "nombre": "Aro de Luz LED para Selfie Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Lámpara LED con clip para smartphone, 3 tonos de luz para streaming y videollamadas.",
+  "marca": "GadgetMaster",
+  "categoria": "accesorios",
+  "precio_pen": 70,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp"
+  ],
+  "especificaciones": {
+   "tonos": 3,
+   "alimentacion": "USB recargable"
+  }
+ },
+ {
+  "base": "Selfie Stick Monopod",
+  "nombre": "Palo Selfie Bluetooth",
+  "variante": "Estándar",
+  "descripcion": "Palo selfie extensible con disparador Bluetooth y trípode integrado.",
+  "marca": "SnapTech",
+  "categoria": "accesorios",
+  "precio_pen": 49,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp"
+  ],
+  "especificaciones": {
+   "extension": "80 cm",
+   "conectividad": "Bluetooth"
+  }
+ },
+ {
+  "base": "Selfie Stick Monopod",
+  "nombre": "Palo Selfie Bluetooth Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Palo selfie extensible con disparador Bluetooth y trípode integrado.",
+  "marca": "SnapTech",
+  "categoria": "accesorios",
+  "precio_pen": 61,
+  "descuento_ref": 19,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp"
+  ],
+  "especificaciones": {
+   "extension": "80 cm",
+   "conectividad": "Bluetooth"
+  }
+ },
+ {
+  "base": "TV Studio Camera Pedestal",
+  "nombre": "Pedestal de Estudio para Cámara",
+  "variante": "Estándar",
+  "descripcion": "Pedestal profesional con ruedas para estudios de TV y streaming.",
+  "marca": "ProVision",
+  "categoria": "accesorios",
+  "precio_pen": 1875,
+  "descuento_ref": 8,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp"
+  ],
+  "especificaciones": {
+   "carga_max": "30 kg",
+   "material": "Acero"
+  }
+ },
+ {
+  "base": "TV Studio Camera Pedestal",
+  "nombre": "Pedestal de Estudio para Cámara Edición Pack",
+  "variante": "Edición Pack",
+  "descripcion": "Pedestal profesional con ruedas para estudios de TV y streaming.",
+  "marca": "ProVision",
+  "categoria": "accesorios",
+  "precio_pen": 2344,
+  "descuento_ref": 8,
+  "imagenes": [
+   "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp"
+  ],
+  "especificaciones": {
+   "carga_max": "30 kg",
+   "material": "Acero"
+  }
+ }
+]
